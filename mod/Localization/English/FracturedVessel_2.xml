@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">Enemies Abound</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">Reach into a creature&apos;s mind and scramble its sense of friend and foe. On a failed Intelligence save it treats every creature around it as an enemy, including its own allies and you.&lt;br&gt;&lt;br&gt;Whenever it takes damage it can repeat the save, ending the effect on a success.</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">Jagged Crown of Madness</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">Crown of madness, overridden by your Delirium. Costs you 4 psychic damage on top of the spell slot. Only castable in Delirium.&lt;br&gt;&lt;br&gt;Works on any creature with Intelligence 4 or higher, lasts as long as you keep concentrating, and every creature the crowned target hits takes an extra [1]. Use Point the Madness to choose who it goes after.</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">Point the Madness</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">Mark a creature. Anyone under your Jagged Crown of Madness goes after it first until your next turn.</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">Blood-Fueled Arcana</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">Blood-Fueled Arcana: +1 die size</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">Blood-Fueled Arcana pushed this spell&apos;s damage dice up as much as one size.</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">Blood-Fueled Arcana: +2 die sizes</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">Blood-Fueled Arcana pushed this spell&apos;s damage dice up as much as two sizes.</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">Blood-Fueled Arcana: +3 die sizes</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">Blood-Fueled Arcana pushed this spell&apos;s damage dice up as much as three sizes.</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">Blood-Fueled Arcana: +4 die sizes</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">Blood-Fueled Arcana pushed this spell&apos;s damage dice up as much as four sizes.</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">Blood-Fueled Arcana
+d4 to d6: 2 HP per die</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">Every d4 this spell rolls for damage becomes a d6. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">Blood-Fueled Arcana
+d4 to d8: 5 HP per die</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">Every d4 this spell rolls for damage becomes a d8. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">Blood-Fueled Arcana
+d4 to d10: 9 HP per die</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">Every d4 this spell rolls for damage becomes a d10. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">Blood-Fueled Arcana
+d4 to d12: 14 HP per die</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">Every d4 this spell rolls for damage becomes a d12. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">Blood-Fueled Arcana
+d6 to d8: 2 HP per die</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">Every d6 this spell rolls for damage becomes a d8. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">Blood-Fueled Arcana
+d6 to d10: 5 HP per die</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">Every d6 this spell rolls for damage becomes a d10. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">Blood-Fueled Arcana
+d6 to d12: 9 HP per die</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">Every d6 this spell rolls for damage becomes a d12. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">Blood-Fueled Arcana
+d8 to d10: 2 HP per die</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">Every d8 this spell rolls for damage becomes a d10. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">Blood-Fueled Arcana
+d8 to d12: 5 HP per die</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">Every d8 this spell rolls for damage becomes a d12. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">Blood-Fueled Arcana
+d10 to d12: 2 HP per die</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">Every d10 this spell rolls for damage becomes a d12. Spells with more than one die size ask once for each. A die costs 2 HP for one size up, 5 for two, 9 for three and 14 for four, paid once the spell lands. Temporary hit points go first.</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">Enemies Abound</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">Can&apos;t tell friend from foe and treats every creature as an enemy. Repeats the Intelligence save whenever it takes damage.</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">Jagged Crown of Madness</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">Attacks whoever the caster points it at. Every creature it hits takes an extra [1]. Makes a Wisdom save at the end of each turn.</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">Marked by Madness</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">Anyone under a Jagged Crown of Madness goes after this creature first.</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">Psychic Pressure</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">Psychic Pressure Used</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">Psychic Pressure is used up until your next turn.</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">Psychic Pressure</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">Has disadvantage on its saving throw against this spell.</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">Sympathetic Agony</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">Sympathetic Agony</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">Shares the Fractured Mind&apos;s pain.</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">Deepened Reservoir</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">[1] from Unbound Delirium (three times your Wizard level plus your Intelligence modifier).</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">Final Fracture Spent</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">Final Fracture comes back after a long rest.</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">Final Fracture</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">Caught in a shattering mind.</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">Shattered Terror</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">Frightened by a Fractured Mind&apos;s collapse. Runs as far away as it can.</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">Sovereign of Delirium</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">Your madness spills outward. You learn Jagged Crown of Madness, a version of crown of madness you can only cast in Delirium, for 4 psychic damage. It works on any creature with Intelligence 4 or higher, lasts as long as you concentrate, and adds [1] to every hit the crowned creature lands.&lt;br&gt;&lt;br&gt;You also learn Point the Madness, a bonus action that picks who the crowned creature goes after.</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">Psychic Lash</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">Every creature this one hits takes an extra [1].</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">While in Delirium, once per turn, when you cast an Enchantment spell or a spell that deals psychic damage and calls for a saving throw, you can take 4 psychic damage to give its first target disadvantage on the save. Fractured Focus leaves your concentration on that spell alone.&lt;br&gt;&lt;br&gt;You get asked when you cast. Set it to always or never in the Reactions panel.</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">While in Delirium, when you take damage, including from your own features, you can use your reaction to make a creature within [1] share it. The creature that hurt you is picked if it&apos;s in range, otherwise the nearest enemy. It makes an Intelligence save, and on a fail takes [2] or half the damage you took, whichever is higher.&lt;br&gt;&lt;br&gt;It asks you like any other reaction. Set it to always or never in the Reactions panel.</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">Apotheosis of the Shattered Mind</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">Deepened Reservoir: Delirium gives you [1] instead (three times your Wizard level plus your Intelligence modifier).&lt;br&gt;&lt;br&gt;Siphoning Overdrive: a 12 on a die upgraded by Blood-Fueled Arcana explodes into another d12, and you regain hit points equal to your Intelligence modifier for each one.</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">When you go down while in Delirium, your mind shatters outward. You take one failed death saving throw, and every enemy within [1] makes a Wisdom save or is frightened and runs from you until the end of its next turn.&lt;br&gt;&lt;br&gt;Once per long rest. It happens on its own: a downed character can&apos;t answer a reaction.</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">You just took damage. Make a creature within [1] share it: it makes an Intelligence save, and on a fail takes [2] or half the damage you took, whichever is higher.</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">You just paid blood for your own magic. Make a creature within [1] share it: it makes an Intelligence save, and on a fail takes [2] or half the blood you paid, whichever is higher.</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">Take 4 psychic damage to give this spell&apos;s first target disadvantage on its saving throw. Fractured Focus leaves your concentration on it alone.</content>
+</contentList>

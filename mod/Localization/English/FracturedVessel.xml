@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">School of the Fractured Mind</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">Your mind is cracked, and magic pours through the cracks. Fractured Minds trade their own blood and sanity for raw power, and they don't always pick who gets hurt.</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">Delirium</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">Uses of Unbound Delirium. Comes back on a long rest.</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">Unbound Delirium</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">Let the madness in for 1 minute. You gain [1] and Blood-Fueled Arcana works, but attacks against you have advantage and your concentration starts slipping.&lt;br&gt;&lt;br&gt;Ends early if you're incapacitated, or if a turn of yours ends without you casting a spell or taking damage.</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">Unbound Delirium (Spell Slot)</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">Out of Delirium uses? Burn a spell slot of 2nd level or higher to go in anyway.</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">End Delirium</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">Pull yourself back together and end Unbound Delirium.</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">Unbound Delirium</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">Attacks against you have advantage. Blood-Fueled Arcana is active.&lt;br&gt;&lt;br&gt;At the end of each of your turns, if you're concentrating on a spell that isn't a Madness spell, make a Constitution save (DC 10 + the spell's level) or lose concentration.&lt;br&gt;&lt;br&gt;Ends if a turn of yours ends without you casting a spell or taking damage.</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">Volatile Reservoir</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">[1] from Unbound Delirium (twice your Wizard level plus your Intelligence modifier). Whatever is left vanishes when Delirium ends.</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">Blood-Fueled Arcana</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">While in Unbound Delirium, you can push a damaging spell&apos;s dice up in size as you cast it: d4 to d6 to d8 to d10 to d12. Every damage die of the spell goes up together.&lt;br&gt;&lt;br&gt;Each size costs blood for every die: 2 psychic damage per die for the first size, 3 more for the second, 4 for the third and 5 for the fourth. One size on an 8-dice fireball costs 16. It comes out of temporary hit points first, ignores resistance and can&apos;t break your concentration.&lt;br&gt;&lt;br&gt;When you cast, pick how many sizes from the reaction prompt, or skip it. Each choice can be set to always or never in the Reactions panel.</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">Scarred Psyche</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">You gain proficiency in Intimidation and resistance to psychic damage.&lt;br&gt;&lt;br&gt;Your Madness spells are always prepared: Mind Sliver, Dissonant Whispers and Crown of Madness, then more as you level.</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">Fractured Focus</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">Your cracked mind fights to hold a spell that isn't madness.</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">Unbound Delirium</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">As a bonus action, enter Delirium for 1 minute. You can do this [1] times per long rest (your Proficiency Bonus), and after that by spending a spell slot of 2nd level or higher.</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">Delirium Fed</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">Delirium: Use a Charge</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">Delirium: Burn a Spell Slot</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">You cast a spell or took damage, so your Delirium holds. If one of your turns ends without either, Delirium ends.</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">Blood Price</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">Paid in hit points to fuel the Fractured Mind&apos;s madness.</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">Mind Sliver</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">Drive a spike of psychic power into a creature's mind. It takes [1] on a failed Intelligence save and subtracts 1d4 from its saving throws until the end of your next turn.</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">The next saving throws of this creature take a 1d4 penalty.</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">Synaptic Static</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">Subtract 1d6 from attack rolls and saving throws. Makes an Intelligence save at the end of each turn to shake it off.</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">Synaptic Static</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">Psychic energy bursts in a [1] radius. Creatures that fail an Intelligence save take [2] and get muddled thoughts, taking a 1d6 penalty to attacks and saves for up to 10 turns. On a success they take half and nothing else.</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">Power Word Pain</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">Speak a word that floods a creature with pain. It takes [1], and if it has 100 hit points or fewer it's wracked with pain until it makes a Constitution save at the end of one of its turns.</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">Barely able to move, with disadvantage on attacks, ability checks and every saving throw except Constitution. A Constitution save at the end of each turn ends it.</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">Feeblemind</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">Shatter a creature's mind. It takes [1], and on a failed Intelligence save its Intelligence and Charisma collapse and it can't cast spells. It repeats the save at the end of each of its turns.</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">Can't cast spells, Intelligence and Charisma are ruined. An Intelligence save at the end of each turn ends it.</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">Weird</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">Fill the minds of everything in a [1] radius with their deepest fears. Creatures that fail a Wisdom save take [2] and are Frightened, on a success they take half.</content>
+</contentList>

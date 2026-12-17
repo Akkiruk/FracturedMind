@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="SpellLists">
+        <node id="root">
+            <children>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 3"/>
+                    <attribute id="Spells" type="LSString" value="Target_MindSliver;Target_DissonantWhispers;Target_CrownOfMadness"/>
+                    <attribute id="UUID" type="guid" value="42d11ca8-2018-468d-b120-4b7e0cf782d0"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 5"/>
+                    <attribute id="Spells" type="LSString" value="Target_FV_EnemiesAbound"/>
+                    <attribute id="UUID" type="guid" value="325e9f8c-4fd7-4eff-9f45-c4bd0758ff15"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 6"/>
+                    <attribute id="Spells" type="LSString" value="Target_FV_JaggedCrown;Target_FV_PointTheMadness"/>
+                    <attribute id="UUID" type="guid" value="5e0d565e-065a-4cad-abaa-28a3732c12f8"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 7"/>
+                    <attribute id="Spells" type="LSString" value="Target_Confusion"/>
+                    <attribute id="UUID" type="guid" value="8ed60356-1ba2-440d-a958-23b2bb5c2384"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 9"/>
+                    <attribute id="Spells" type="LSString" value="Target_SynapticStatic"/>
+                    <attribute id="UUID" type="guid" value="98dc0254-477d-4036-986a-ff6a8d751cb5"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 11"/>
+                    <attribute id="Spells" type="LSString" value="Target_IrresistibleDance"/>
+                    <attribute id="UUID" type="guid" value="30d2dc4d-b9ff-4bc9-b1c9-8bd6438fa84d"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 13"/>
+                    <attribute id="Spells" type="LSString" value="Target_Apo_PowerWordPain"/>
+                    <attribute id="UUID" type="guid" value="8dcb43ab-dc5e-4183-88a7-cc774f48ccf2"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 15"/>
+                    <attribute id="Spells" type="LSString" value="Target_Feeblemind"/>
+                    <attribute id="UUID" type="guid" value="fac85024-a9b3-48d7-9335-d118d58f21fd"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Fractured Vessel 17"/>
+                    <attribute id="Spells" type="LSString" value="Target_Apo_Weird"/>
+                    <attribute id="UUID" type="guid" value="c93a8f5a-5660-4da4-a0e5-04134629cd6e"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

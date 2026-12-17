@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="Progressions">
+        <node id="root">
+            <children>
+                <node id="Progression">
+                    <attribute id="Boosts" type="LSString" value="ActionResource(FV_Delirium,2,0)"/>
+                    <attribute id="Level" type="uint8" value="3"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="PassivesAdded" type="LSString" value="FV_UnboundDelirium;FV_UnboundDeliriumBoosts;FV_BloodFueledArcana;FV_BloodFueledArcanaBoosts;FV_ScarredPsyche;FV_ScarredPsycheBoosts"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(42d11ca8-2018-468d-b120-4b7e0cf782d0,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="16ce5568-4816-4638-a603-02d4cfd70254"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Boosts" type="LSString" value="ActionResource(FV_Delirium,1,0)"/>
+                    <attribute id="Level" type="uint8" value="5"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(325e9f8c-4fd7-4eff-9f45-c4bd0758ff15,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="7ea2d169-8c04-4991-ac14-561cb638b84a"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="6"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="PassivesAdded" type="LSString" value="FV_SovereignOfDelirium;FV_PsychicPressure;FV_PsychicPressureBoosts"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(5e0d565e-065a-4cad-abaa-28a3732c12f8,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="39447967-59a0-4fca-9c76-43db1971f86a"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="7"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(8ed60356-1ba2-440d-a958-23b2bb5c2384,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="4c90e539-96ec-44fa-b05a-e0f64218832f"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Boosts" type="LSString" value="ActionResource(FV_Delirium,1,0)"/>
+                    <attribute id="Level" type="uint8" value="9"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(98dc0254-477d-4036-986a-ff6a8d751cb5,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="9f388224-54b8-4aa2-81a9-2760f8227f88"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="10"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="PassivesAdded" type="LSString" value="FV_SympatheticAgony;FV_SympatheticAgonyBoosts"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="67c77a61-ad3f-413d-85e4-910b8eedcb27"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="11"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(30d2dc4d-b9ff-4bc9-b1c9-8bd6438fa84d,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="d0bff494-7ff3-4c0c-b88f-9bf8de19762b"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Boosts" type="LSString" value="ActionResource(FV_Delirium,1,0)"/>
+                    <attribute id="Level" type="uint8" value="13"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(8dcb43ab-dc5e-4183-88a7-cc774f48ccf2,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="adc68efb-382d-4869-99da-521fbedb4292"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="14"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="PassivesAdded" type="LSString" value="FV_Apotheosis;FV_FinalFracture;FV_FinalFractureBoosts"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="6a3237ad-d3ad-4d85-89f1-59a2ad2fd31f"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="15"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(fac85024-a9b3-48d7-9335-d118d58f21fd,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="6fcf8829-58a1-4be2-b153-367e4ed509eb"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Boosts" type="LSString" value="ActionResource(FV_Delirium,1,0)"/>
+                    <attribute id="Level" type="uint8" value="17"/>
+                    <attribute id="Name" type="LSString" value="FracturedVessel"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(c93a8f5a-5660-4da4-a0e5-04134629cd6e,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="a61f0223-39c6-4b44-86f9-760748d98f2b"/>
+                    <attribute id="UUID" type="guid" value="cf2d1dba-c3a0-42be-a2f1-390bb0eed750"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

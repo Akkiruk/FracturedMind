@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="LevelMapValues">
+        <node id="root">
+            <children>
+                <node id="LevelMapSeries">
+                    <attribute id="Level1" type="LSString" value="2"/>
+                    <attribute id="Level2" type="LSString" value="2"/>
+                    <attribute id="Level3" type="LSString" value="2"/>
+                    <attribute id="Level4" type="LSString" value="2"/>
+                    <attribute id="Level5" type="LSString" value="2"/>
+                    <attribute id="Level6" type="LSString" value="2"/>
+                    <attribute id="Level7" type="LSString" value="2"/>
+                    <attribute id="Level8" type="LSString" value="2"/>
+                    <attribute id="Level9" type="LSString" value="2"/>
+                    <attribute id="Level10" type="LSString" value="2"/>
+                    <attribute id="Level11" type="LSString" value="2"/>
+                    <attribute id="Level12" type="LSString" value="2"/>
+                    <attribute id="Level13" type="LSString" value="2"/>
+                    <attribute id="Level14" type="LSString" value="3"/>
+                    <attribute id="Level15" type="LSString" value="3"/>
+                    <attribute id="Level16" type="LSString" value="3"/>
+                    <attribute id="Level17" type="LSString" value="3"/>
+                    <attribute id="Level18" type="LSString" value="3"/>
+                    <attribute id="Level19" type="LSString" value="3"/>
+                    <attribute id="Level20" type="LSString" value="3"/>
+                    <attribute id="Name" type="FixedString" value="FV_ReservoirMult"/>
+                    <attribute id="PreferredClassUUID" type="guid" value="a865965f-501b-46e9-9eaa-7748e8c04d09"/>
+                    <attribute id="UUID" type="guid" value="a21922a6-874a-5870-bea5-59e21a1a0c52"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

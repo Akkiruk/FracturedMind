@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="ActionResourceDefinitions">
+        <node id="root">
+            <children>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h716feee5g3b2bgbe83g5285gf04237969096" version="1"/>
+                    <attribute id="Name" type="FixedString" value="FV_Delirium"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="f53fb446-061a-4484-9878-66c375170c6d"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
