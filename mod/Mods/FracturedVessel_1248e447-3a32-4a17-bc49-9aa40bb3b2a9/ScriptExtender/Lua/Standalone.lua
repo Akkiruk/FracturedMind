@@ -53,8 +53,8 @@ local function addSynapticStatic()
     -- 8d6 at 5th level, one more d6 per slot above
     for level = 5, 9 do
         local dice = (level + 3) .. "d6"
-        local name = level == 5 and "Target_SynapticStatic" or ("Target_SynapticStatic_" .. level)
-        local spell = Ext.Stats.Create(name, "SpellData", level == 5 and "Target_Shatter" or "Target_SynapticStatic")
+        local spellName = level == 5 and "Target_SynapticStatic" or ("Target_SynapticStatic_" .. level)
+        local spell = Ext.Stats.Create(spellName, "SpellData", level == 5 and "Target_Shatter" or "Target_SynapticStatic")
         spell.Level = 5
         spell.DisplayName = "hea55b150gf4f4g4701gb938g05b069757b73;1"
         spell.Description = "hf28c39d7g20d7g4004gbe55gf7347915cab9;1"
@@ -170,13 +170,13 @@ Ext.Events.StatsLoaded:Subscribe(function()
     if not Ext.Stats.Get("Target_Feeblemind", nil, false) then addFeeblemind() end
     if not Ext.Stats.Get("Target_Apo_Weird", nil, false) then addWeird() end
     if Ext.Mod.IsModLoaded(AIO) then return end
-    for _, kind in ipairs({"SpellData", "PassiveData", "StatusData", "InterruptData"}) do
-        for _, name in ipairs(Ext.Stats.GetStats(kind)) do
-            if name:find("FV_") then
-                local stat = Ext.Stats.Get(name)
-                if ICONS[stat.Icon] then
-                    stat.Icon = ICONS[stat.Icon]
-                    stat:Sync()
+    for _, statType in ipairs({"SpellData", "PassiveData", "StatusData", "InterruptData"}) do
+        for _, statName in ipairs(Ext.Stats.GetStats(statType)) do
+            if statName:find("FV_") then
+                local statEntry = Ext.Stats.Get(statName)
+                if ICONS[statEntry.Icon] then
+                    statEntry.Icon = ICONS[statEntry.Icon]
+                    statEntry:Sync()
                 end
             end
         end
@@ -186,14 +186,14 @@ end)
 -- the subclass gets its first features wherever the wizard picks one: 3 with AIO, 2 without
 function FV_SubclassLevel()
     local wizTable = tostring(Ext.StaticData.Get(WIZARD, "ClassDescription").ProgressionTableUUID)
-    local pick
-    for _, id in ipairs(Ext.StaticData.GetAll("Progression")) do
-        local p = Ext.StaticData.Get(id, "Progression")
-        if tostring(p.TableUUID) == wizTable and #p.SubClasses > 0 and (not pick or p.Level < pick) then
-            pick = p.Level
+    local pickLevel
+    for _, progressionId in ipairs(Ext.StaticData.GetAll("Progression")) do
+        local progression = Ext.StaticData.Get(progressionId, "Progression")
+        if tostring(progression.TableUUID) == wizTable and #progression.SubClasses > 0 and (not pickLevel or progression.Level < pickLevel) then
+            pickLevel = progression.Level
         end
     end
-    return pick or 3
+    return pickLevel or 3
 end
 
 -- static data can get rebuilt after SessionLoaded, so set it again once the game is running
@@ -201,6 +201,6 @@ local function moveFirstLevel()
     Ext.StaticData.Get(FIRST_LEVEL, "Progression").Level = FV_SubclassLevel()
 end
 Ext.Events.SessionLoaded:Subscribe(moveFirstLevel)
-Ext.Events.GameStateChanged:Subscribe(function(e)
-    if tostring(e.ToState) == "Running" or tostring(e.ToState) == "Menu" then moveFirstLevel() end
+Ext.Events.GameStateChanged:Subscribe(function(event)
+    if tostring(event.ToState) == "Running" or tostring(event.ToState) == "Menu" then moveFirstLevel() end
 end)
