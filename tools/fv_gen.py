@@ -10,7 +10,7 @@ rows = [  # level, row uuid, spell list uuid, spells, delirium uses added, passi
  (10, "67c77a61-ad3f-413d-85e4-910b8eedcb27", None, "", 0, "FV_SympatheticAgony;FV_SympatheticAgonyBoosts"),
  (11, "d0bff494-7ff3-4c0c-b88f-9bf8de19762b", "30d2dc4d-b9ff-4bc9-b1c9-8bd6438fa84d", "Target_IrresistibleDance", 0, ""),
  (13, "adc68efb-382d-4869-99da-521fbedb4292", "8dcb43ab-dc5e-4183-88a7-cc774f48ccf2", "Target_Apo_PowerWordPain", 1, ""),
- (14, "6a3237ad-d3ad-4d85-89f1-59a2ad2fd31f", None, "", 0, "FV_Apotheosis;FV_FinalFracture"),
+ (14, "6a3237ad-d3ad-4d85-89f1-59a2ad2fd31f", None, "", 0, "FV_Apotheosis;FV_FinalFracture;FV_FinalFractureBoosts"),
  (15, "6fcf8829-58a1-4be2-b153-367e4ed509eb", "fac85024-a9b3-48d7-9335-d118d58f21fd", "Target_Feeblemind", 0, ""),
  (17, "cf2d1dba-c3a0-42be-a2f1-390bb0eed750", "c93a8f5a-5660-4da4-a0e5-04134629cd6e", "Target_Apo_Weird", 1, ""),
 ]
