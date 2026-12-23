@@ -87,16 +87,20 @@ end
 
 -- Sympathetic Agony
 local agonyFor = {}
-local agonyPending = {}
+-- her blood and real hits each have their own interrupt, so they're kept apart. a no doesn't tell Lua
+-- anything, and those numbers would end up in the next yes. hits are per attacker
+local agonyBlood = {}
+local agonyHits = {}
+local agonyAnswer = {}
 
 -- real hits ask through their own OnCastHit interrupt, so they only leave the numbers for the yes.
 -- her own blood isn't a hit and goes through the marker
-local function offerAgony(charGuid, taken, fromGuid, isHit)
+local function offerAgony(charGuid, taken, fromGuid, hit)
     if taken <= 0 or not hasStatus(charGuid, "FV_DELIRIUM") then return end
     if Osi.HasPassive(charGuid, "FV_SympatheticAgony") ~= 1 then return end
     local entity = Ext.Entity.Get(charGuid)
     local reactions = entity.ActionResources.Resources[reactionId()]
-    if not isHit and (not reactions or reactions[1].Amount < 1) then return end
+    if not hit and (not reactions or reactions[1].Amount < 1) then return end
 
     local target
     if fromGuid and fromGuid ~= charGuid and Osi.IsDead(fromGuid) == 0 and Osi.IsEnemy(charGuid, fromGuid) == 1 and Osi.GetDistanceTo(charGuid, fromGuid) <= 9 then
@@ -109,9 +113,45 @@ local function offerAgony(charGuid, taken, fromGuid, isHit)
     if not target then return end
 
     -- the reaction itself costs the reaction point
-    agonyPending[shortGuid(charGuid)] = { target = target, taken = taken, at = Ext.Utils.MonotonicTime(), isHit = isHit }
+    local wizard = shortGuid(charGuid)
+    local offer = { target = target, taken = taken, at = Ext.Utils.MonotonicTime() }
     log("agony offered", taken, "->", target)
-    if not isHit then offerMarker(charGuid, "FV_AGONY_CHANCE") end
+    if hit then
+        offer.story = hit.story
+        agonyHits[wizard] = agonyHits[wizard] or {}
+        agonyHits[wizard][shortGuid(hit.attacker)] = offer
+    else
+        agonyBlood[wizard] = offer
+        offerMarker(charGuid, "FV_AGONY_CHANCE")
+    end
+end
+
+-- the used interrupt knows which prompt she said yes to and who was attacking
+Ext.Entity.OnCreate("ServerInterruptUsed", function(entity)
+    for interrupt, events in pairs(entity.ServerInterruptUsed.Interrupts) do
+        local name = interrupt.InterruptData and tostring(interrupt.InterruptData.Interrupt) or ""
+        if name == "Interrupt_FV_SympatheticAgonySelf" then
+            for event in pairs(events) do agonyAnswer[event.Target.Uuid.EntityUuid] = { blood = true } end
+        elseif name == "Interrupt_FV_SympatheticAgony" then
+            for event in pairs(events) do
+                local wizard, attacker = event.Target, event.Source
+                if event.SwapSourceTarget then wizard, attacker = attacker, wizard end
+                agonyAnswer[wizard.Uuid.EntityUuid] = { from = attacker.Uuid.EntityUuid }
+            end
+        end
+    end
+end)
+
+local function answeredOffer(wizard, answer)
+    if answer and answer.blood then return agonyBlood[wizard] end
+    local hits = agonyHits[wizard] or {}
+    if answer then return hits[answer.from] end
+    -- no word on which prompt it was, the latest one is the best guess
+    local latest = agonyBlood[wizard]
+    for _, offer in pairs(hits) do
+        if not latest or offer.at > latest.at then latest = offer end
+    end
+    return latest
 end
 
 -- self-damage from our features: temp hp first, ignores resistance, no concentration check.
@@ -323,6 +363,7 @@ end)
 -- Psychic Pressure: the spell it was used on is safe from Fractured Focus
 local pressured = {}
 local pressureCast = {}
+local lastCast = {}
 
 local function canPressure(caster, spellName)
     if not hasStatus(caster, "FV_DELIRIUM") or hasStatus(caster, "FV_PRESSURE_SPENT") then return end
@@ -335,8 +376,9 @@ end
 local function applyPressure(caster, target, spellName, storyId)
     pressureCast[caster] = { target = target, story = storyId }
     -- a second pressured spell doesn't undo the first, she may still be concentrating on that one
-    pressured[caster] = pressured[caster] or {}
-    pressured[caster][rootSpell(spellName)] = true
+    local safeSpells = pressured[shortGuid(caster)] or {}
+    pressured[shortGuid(caster)] = safeSpells
+    safeSpells[rootSpell(spellName)] = true
     Osi.ApplyStatus(caster, "FV_PRESSURE_SPENT", 6, 1, caster)
     Osi.ApplyStatus(target, "FV_PSYCHIC_PRESSURE", -1, 1, caster)
     log("pressure", spellName, "on", target)
@@ -405,6 +447,8 @@ local function arcanaMarker(caster, spellName)
 end
 
 Ext.Osiris.RegisterListener("StartedPreviewingSpell", 4, "after", function(caster, spellName)
+    -- or a quick yes on the next spell gets matched to the one before it
+    lastCast[shortGuid(caster)] = nil
     arcanaMarker(caster, spellName)
 end)
 
@@ -413,14 +457,24 @@ Ext.Osiris.RegisterListener("UsingSpell", 5, "after", function(caster, spellName
     Osi.RemoveStatus(caster, "FV_AGONY_CHANCE")
     Ext.Timer.WaitFor(10000, function() storySpell[storyId] = nil end)
 
-    if rootSpell(spellName) == "Target_FV_JaggedCrown" then
+    local casterId = shortGuid(caster)
+    agonyBlood[casterId] = nil
+    -- whoever attacks again is past the last prompt. UsingSpell can come after the damage, so not this attack's own
+    for _, hits in pairs(agonyHits) do
+        if hits[casterId] and hits[casterId].story ~= storyId then hits[casterId] = nil end
+    end
+
+    local rootName = rootSpell(spellName)
+    -- cast again without Pressure, so it's not safe anymore
+    local pressing = pressureCast[caster]
+    if pressured[casterId] and not (pressing and pressing.story == storyId) then pressured[casterId][rootName] = nil end
+    if rootName == "Target_FV_JaggedCrown" then
         Ext.Timer.WaitFor(800, function() selfHurt(caster, 4) end)
     end
 end)
 
 -- the yes and the cast's target can come in either order, whichever is second does it. the windows
 -- are long because the cast waits while she reads the reaction prompt
-local lastCast = {}
 local pressureArmed = {}
 
 local function tryPressure(caster)
@@ -461,7 +515,7 @@ Ext.Osiris.RegisterListener("TurnEnded", 1, "after", function(charGuid)
     local spellName = concentration and concentration.SpellId and concentration.SpellId.Prototype
     if not spellName or spellName == "" then return end
     local rootName, statEntry = rootSpell(spellName)
-    if MADNESS[rootName] or (pressured[charGuid] or {})[rootName] or not statEntry then return end
+    if MADNESS[rootName] or (pressured[shortGuid(charGuid)] or {})[rootName] or not statEntry then return end
     local level = statEntry.PowerLevel and statEntry.PowerLevel > 0 and statEntry.PowerLevel or statEntry.Level
     if level < 1 then return end
     log("fractured focus", spellName, "DC", 10 + level)
@@ -470,20 +524,23 @@ end)
 
 -- damage from anything else. one hit can come in as several damage types, so add them up first
 local incoming = {}
-Ext.Osiris.RegisterListener("AttackedBy", 7, "after", function(defender, owner, attacker, _, amount)
+Ext.Osiris.RegisterListener("AttackedBy", 7, "after", function(defender, owner, attacker, _, amount, _, storyId)
     if amount <= 0 or not hasStatus(defender, "FV_DELIRIUM") then return end
     -- our own self-damage already went through agony in selfHurt
     if owner == defender or attacker == defender then return end
-    local pendingHit = incoming[defender]
+    local NOBODY = "NULL_00000000-0000-0000-0000-000000000000"
+    if attacker == NOBODY then attacker = owner end
+    local hitKey = defender .. attacker
+    local pendingHit = incoming[hitKey]
     if pendingHit then
         pendingHit.total = pendingHit.total + amount
         return
     end
-    incoming[defender] = { total = amount, from = owner ~= "NULL_00000000-0000-0000-0000-000000000000" and owner or attacker }
+    incoming[hitKey] = { total = amount, from = owner ~= NOBODY and owner or attacker, attacker = attacker, story = storyId }
     Ext.Timer.WaitFor(300, function()
-        local queued = incoming[defender]
-        incoming[defender] = nil
-        offerAgony(defender, queued.total, queued.from, true)
+        local queued = incoming[hitKey]
+        incoming[hitKey] = nil
+        offerAgony(defender, queued.total, queued.from, queued)
     end)
 end)
 
@@ -516,22 +573,30 @@ Ext.Osiris.RegisterListener("StatusApplied", 4, "after", function(target, status
         return
     end
     if status == "FV_AGONY_GO" then
-        -- a yes on a hit can come before AttackedBy has added the hit up, so give it a moment.
-        -- what's there already may be from an earlier hit she said no to
-        local attempts, saidYes = 0, Ext.Utils.MonotonicTime()
+        -- a yes on a hit can come before the damage has landed, an arrow takes a while. an older hit from the
+        -- same attack only counts if nothing newer shows up
+        local wizard = shortGuid(target)
+        local attempts, saidYes, answer = 0, Ext.Utils.MonotonicTime(), nil
         local function sendAgony()
-            local pending = agonyPending[shortGuid(target)]
-            local old = pending and pending.isHit and pending.at < saidYes - 1000
-            if (not pending and attempts < 8) or (old and attempts < 4) then
+            answer = answer or agonyAnswer[wizard]
+            agonyAnswer[wizard] = nil
+            local offer = answeredOffer(wizard, answer)
+            local old = offer and offer.at < saidYes - 1000 and not (answer and answer.blood)
+            local maxAttempts = not offer and 20 or old and 8 or not answer and 2 or 0
+            if attempts < maxAttempts then
                 attempts = attempts + 1
                 Ext.Timer.WaitFor(250, sendAgony)
                 return
             end
-            agonyPending[shortGuid(target)] = nil
-            if pending and Osi.IsDead(pending.target) == 0 then
-                agonyFor[shortGuid(pending.target)] = { src = target, taken = pending.taken }
-                log("agony", pending.taken, "->", pending.target)
-                Osi.ApplyStatus(pending.target, "FV_AGONY_ROLL", 0, 1, target)
+            if not offer then return end
+            if agonyBlood[wizard] == offer then agonyBlood[wizard] = nil end
+            for attacker, hit in pairs(agonyHits[wizard] or {}) do
+                if hit == offer then agonyHits[wizard][attacker] = nil end
+            end
+            if Osi.IsDead(offer.target) == 0 then
+                agonyFor[shortGuid(offer.target)] = { src = target, taken = offer.taken }
+                log("agony", offer.taken, "->", offer.target)
+                Osi.ApplyStatus(offer.target, "FV_AGONY_ROLL", 0, 1, target)
             end
         end
         sendAgony()
@@ -595,7 +660,7 @@ Ext.Osiris.RegisterListener("TurnStarted", 1, "after", function(charGuid)
 end)
 
 Ext.Osiris.RegisterListener("StatusRemoved", 4, "after", function(target, status)
-    if status == "FV_DELIRIUM" then pressured[target] = nil end
+    if status == "FV_DELIRIUM" then pressured[shortGuid(target)] = nil end
 end)
 
 Ext.Osiris.RegisterListener("LongRestFinished", 0, "after", function()
