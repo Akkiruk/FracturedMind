@@ -109,7 +109,7 @@ local function offerAgony(charGuid, taken, fromGuid, isHit)
     if not target then return end
 
     -- the reaction itself costs the reaction point
-    agonyPending[shortGuid(charGuid)] = { target = target, taken = taken }
+    agonyPending[shortGuid(charGuid)] = { target = target, taken = taken, at = Ext.Utils.MonotonicTime(), isHit = isHit }
     log("agony offered", taken, "->", target)
     if not isHit then offerMarker(charGuid, "FV_AGONY_CHANCE") end
 end
@@ -334,7 +334,9 @@ end
 
 local function applyPressure(caster, target, spellName, storyId)
     pressureCast[caster] = { target = target, story = storyId }
-    pressured[caster] = rootSpell(spellName)
+    -- a second pressured spell doesn't undo the first, she may still be concentrating on that one
+    pressured[caster] = pressured[caster] or {}
+    pressured[caster][rootSpell(spellName)] = true
     Osi.ApplyStatus(caster, "FV_PRESSURE_SPENT", 6, 1, caster)
     Osi.ApplyStatus(target, "FV_PSYCHIC_PRESSURE", -1, 1, caster)
     log("pressure", spellName, "on", target)
@@ -459,7 +461,7 @@ Ext.Osiris.RegisterListener("TurnEnded", 1, "after", function(charGuid)
     local spellName = concentration and concentration.SpellId and concentration.SpellId.Prototype
     if not spellName or spellName == "" then return end
     local rootName, statEntry = rootSpell(spellName)
-    if MADNESS[rootName] or pressured[charGuid] == rootName or not statEntry then return end
+    if MADNESS[rootName] or (pressured[charGuid] or {})[rootName] or not statEntry then return end
     local level = statEntry.PowerLevel and statEntry.PowerLevel > 0 and statEntry.PowerLevel or statEntry.Level
     if level < 1 then return end
     log("fractured focus", spellName, "DC", 10 + level)
@@ -514,11 +516,13 @@ Ext.Osiris.RegisterListener("StatusApplied", 4, "after", function(target, status
         return
     end
     if status == "FV_AGONY_GO" then
-        -- a yes on a hit can come before AttackedBy has added the hit up, so give it a moment
-        local attempts = 0
+        -- a yes on a hit can come before AttackedBy has added the hit up, so give it a moment.
+        -- what's there already may be from an earlier hit she said no to
+        local attempts, saidYes = 0, Ext.Utils.MonotonicTime()
         local function sendAgony()
             local pending = agonyPending[shortGuid(target)]
-            if not pending and attempts < 8 then
+            local old = pending and pending.isHit and pending.at < saidYes - 1000
+            if (not pending and attempts < 8) or (old and attempts < 4) then
                 attempts = attempts + 1
                 Ext.Timer.WaitFor(250, sendAgony)
                 return
@@ -632,7 +636,6 @@ end
 
 local function patchOld()
     for _, row in pairs(Osi.DB_Players:Get(nil)) do
-        catchUp(row[1])
         for visible, hidden in pairs(SPLIT) do
             if Osi.HasPassive(row[1], visible) == 1 and Osi.HasPassive(row[1], hidden) == 0 then
                 Osi.AddPassive(row[1], hidden)
@@ -644,6 +647,23 @@ local function patchOld()
     end
 end
 
-Ext.Osiris.RegisterListener("LevelGameplayStarted", 2, "after", function() patchOld() end)
-Ext.Osiris.RegisterListener("CharacterJoinedParty", 1, "after", function() patchOld() end)
-Ext.Osiris.RegisterListener("LeveledUp", 1, "after", function() patchOld() end)
+Ext.Osiris.RegisterListener("LevelGameplayStarted", 2, "after", function()
+    for _, row in pairs(Osi.DB_Players:Get(nil)) do catchUp(row[1]) end
+    patchOld()
+end)
+Ext.Osiris.RegisterListener("CharacterJoinedParty", 1, "after", function(character)
+    catchUp(character)
+    patchOld()
+end)
+
+-- the level's own passives land a moment after LeveledUp. catching up before that hands out
+-- everything twice, Delirium charges too
+local levelUps = {}
+Ext.Osiris.RegisterListener("LeveledUp", 1, "after", function(character)
+    patchOld()
+    local count = (levelUps[character] or 0) + 1
+    levelUps[character] = count
+    Ext.Timer.WaitFor(4000, function()
+        if levelUps[character] == count then catchUp(character) end
+    end)
+end)
