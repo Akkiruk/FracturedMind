@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">Kırık Zihin Okulu</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">Zihnin çatlak ve çatlaklardan büyü akıyor. Kırık Zihinler ham güç için kendi kanlarını ve akıl sağlıklarını verir, kimin zarar göreceğini de her zaman seçmezler.</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">Hezeyan</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">Dizginsiz Hezeyan kullanımları. Uzun dinlenmede yenilenir.</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">Dizginsiz Hezeyan</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">Deliliği 1 dakikalığına içeri al. [1] kazanırsın ve Kanla Beslenen Büyü çalışır, ama sana yapılan saldırıların avantajı olur ve konsantrasyonun kaymaya başlar.&lt;br&gt;&lt;br&gt;Etkisiz hale gelirsen ya da bir turun büyü yapmadan veya hasar almadan biterse erken sona erer.</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">Dizginsiz Hezeyan (Büyü Yuvası)</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">Hezeyan kullanımların bitti mi? Yine de girmek için 2. seviye veya üstü bir büyü yuvası yak.</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">Hezeyanı Bitir</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">Kendini topla ve Dizginsiz Hezeyan'ı bitir.</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">Dizginsiz Hezeyan</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">Sana yapılan saldırıların avantajı vardır. Kanla Beslenen Büyü etkin.&lt;br&gt;&lt;br&gt;Her turunun sonunda, Delilik büyüsü olmayan bir büyüye konsantre oluyorsan bir Dayanıklılık kurtulma zarı at (Zorluk Sınıfı 10 + büyünün seviyesi), başaramazsan konsantrasyonunu kaybedersin.&lt;br&gt;&lt;br&gt;Bir turun büyü yapmadan veya hasar almadan biterse sona erer.</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">Dengesiz Kaynak</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">Dizginsiz Hezeyan'dan [1] (Büyücü seviyenin iki katı artı Zekâ değiştiricin). Kalanı Hezeyan bitince yok olur.</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">Kanla Beslenen Büyü</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">Dizginsiz Hezeyan'dayken hasar veren bir büyüyü yaparken zarlarını büyütebilirsin: d4, d6, d8, d10, d12. Büyünün bütün hasar zarları birlikte büyür.&lt;br&gt;&lt;br&gt;Her boy, her zar için kan ister: ilk boy için zar başına 2 psişik hasar, ikincisi için 3, üçüncüsü için 4, dördüncüsü için 5 daha. 8 zarlık bir ateş topunu bir boy büyütmek 16 tutar. Önce geçici can puanlarından gider, direnci yok sayar ve konsantrasyonunu bozamaz.&lt;br&gt;&lt;br&gt;Büyüyü yaparken tepki penceresinden kaç boy istediğini seç ya da geç. Tepkiler panelinde her seçenek her zaman veya asla olarak ayarlanabilir.</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">Yaralı Ruh</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">Gözdağı becerisinde yetkinlik ve psişik hasara direnç kazanırsın.&lt;br&gt;&lt;br&gt;Delilik büyülerin her zaman hazırdır: Zihin Kıymığı, Uyumsuz Fısıltılar ve Delilik Tacı, seviye atladıkça da yenileri.</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">Kırık Odak</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">Çatlak zihnin, delilik olmayan bir büyüyü tutmakta zorlanır.</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">Dizginsiz Hezeyan</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">Bonus eylemle 1 dakikalığına Hezeyan'a gir. Bunu her uzun dinlenmede [1] kez yapabilirsin (Yetkinlik Bonusun), sonrasında ise 2. seviye veya üstü bir büyü yuvası harcayarak.</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">Hezeyan Doydu</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">Hezeyan: Kullanım Harca</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">Hezeyan: Büyü Yuvası Yak</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">Büyü yaptın ya da hasar aldın, Hezeyan'ın sürüyor. Bir turun ikisi de olmadan biterse Hezeyan sona erer.</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">Kan Bedeli</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">Kırık Zihin'in deliliğini beslemek için ödenen can puanı.</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">Zihin Kıymığı</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">Bir yaratığın zihnine psişik bir kıymık sapla. Zekâ kurtulma zarında başarısız olursa [1] alır ve bir sonraki turunun sonuna kadar kurtulma zarlarından 1d4 çıkarır.</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">Bu yaratığın bir sonraki kurtulma zarları 1d4 ceza alır.</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">Sinaptik Parazit</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">Saldırı zarlarından ve kurtulma zarlarından 1d6 çıkarır. Kurtulmak için her turun sonunda bir Zekâ kurtulma zarı atar.</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">Sinaptik Parazit</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">[1] yarıçapında psişik enerji patlar. Zekâ kurtulma zarında başarısız olan yaratıklar [2] alır ve düşünceleri bulanır: 10 tura kadar saldırı zarlarına ve kurtulma zarlarına 1d6 ceza alırlar. Başarılı olanlar yarısını alır, başka bir şey olmaz.</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">Güç Sözü: Acı</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">Bir yaratığı acıya boğan bir söz söyle. [1] alır ve 100 veya daha az can puanı varsa, turlarından birinin sonunda bir Dayanıklılık kurtulma zarını başarana kadar acıyla kıvranır.</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">Zar zor hareket eder. Saldırılarda, yetenek kontrollerinde ve Dayanıklılık dışındaki bütün kurtulma zarlarında dezavantajı vardır. Her turun sonunda atılan Dayanıklılık kurtulma zarı bunu bitirir.</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">Zihin Köreltme</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">Bir yaratığın zihnini paramparça et. [1] alır ve Zekâ kurtulma zarında başarısız olursa Zekâsı ve Karizması çöker, büyü yapamaz. Her turunun sonunda kurtulma zarını tekrarlar.</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">Büyü yapamaz, Zekâsı ve Karizması mahvolmuştur. Her turun sonunda atılan Zekâ kurtulma zarı bunu bitirir.</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">Tekinsiz</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">[1] yarıçapındaki herkesin zihnini en derin korkularıyla doldur. Bilgelik kurtulma zarında başarısız olan yaratıklar [2] alır ve Korkmuş olur, başarılı olanlar yarısını alır.</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">Her Yer Düşman</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">Bir yaratığın zihnine uzan ve dostla düşmanı birbirine karıştır. Zekâ kurtulma zarında başarısız olursa, kendi müttefikleri ve sen dahil çevresindeki her yaratığı düşman sayar.&lt;br&gt;&lt;br&gt;Her hasar aldığında kurtulma zarını tekrarlayabilir, başarırsa etki biter.</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">Tırtıklı Delilik Tacı</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">Hezeyan'ının bozduğu Delilik Tacı. Büyü yuvasının üstüne 4 psişik hasara mal olur. Sadece Hezeyan'dayken yapılabilir.&lt;br&gt;&lt;br&gt;Zekâsı 4 veya üstü olan her yaratıkta işler, konsantre olduğun sürece devam eder ve taçlı hedefin isabet ettirdiği her yaratık fazladan [1] alır. Kime saldıracağını seçmek için Deliliği Yönelt'i kullan.</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">Deliliği Yönelt</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">Bir yaratığı işaretle. Tırtıklı Delilik Tacı'nın etkisindeki herkes bir sonraki turuna kadar önce ona saldırır.</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">Kanla Beslenen Büyü</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">Kanla Beslenen Büyü: +1 zar boyu</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">Kanla Beslenen Büyü bu büyünün hasar zarlarını bir boy büyüttü.</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">Kanla Beslenen Büyü: +2 zar boyu</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">Kanla Beslenen Büyü bu büyünün hasar zarlarını iki boy büyüttü.</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">Kanla Beslenen Büyü: +3 zar boyu</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">Kanla Beslenen Büyü bu büyünün hasar zarlarını üç boy büyüttü.</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">Kanla Beslenen Büyü: +4 zar boyu</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">Kanla Beslenen Büyü bu büyünün hasar zarlarını dört boy büyüttü.</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">Kanla Beslenen Büyü
+d4'ten d6'ya: zar başına 2 CP</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">Bu büyünün hasar için attığı her d4 bir d6 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">Kanla Beslenen Büyü
+d4'ten d8'e: zar başına 5 CP</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">Bu büyünün hasar için attığı her d4 bir d8 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">Kanla Beslenen Büyü
+d4'ten d10'a: zar başına 9 CP</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">Bu büyünün hasar için attığı her d4 bir d10 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">Kanla Beslenen Büyü
+d4'ten d12'ye: zar başına 14 CP</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">Bu büyünün hasar için attığı her d4 bir d12 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">Kanla Beslenen Büyü
+d6'dan d8'e: zar başına 2 CP</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">Bu büyünün hasar için attığı her d6 bir d8 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">Kanla Beslenen Büyü
+d6'dan d10'a: zar başına 5 CP</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">Bu büyünün hasar için attığı her d6 bir d10 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">Kanla Beslenen Büyü
+d6'dan d12'ye: zar başına 9 CP</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">Bu büyünün hasar için attığı her d6 bir d12 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">Kanla Beslenen Büyü
+d8'den d10'a: zar başına 2 CP</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">Bu büyünün hasar için attığı her d8 bir d10 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">Kanla Beslenen Büyü
+d8'den d12'ye: zar başına 5 CP</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">Bu büyünün hasar için attığı her d8 bir d12 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">Kanla Beslenen Büyü
+d10'dan d12'ye: zar başına 2 CP</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">Bu büyünün hasar için attığı her d10 bir d12 olur. Birden fazla zar boyu olan büyüler her boy için ayrı sorar. Bir zar, bir boy için 2 CP, iki boy için 5, üç boy için 9, dört boy için 14 tutar, bedeli büyü isabet edince ödenir. Önce geçici can puanları gider.</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">Her Yer Düşman</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">Dostu düşmandan ayıramaz ve her yaratığı düşman sayar. Her hasar aldığında Zekâ kurtulma zarını tekrarlar.</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">Tırtıklı Delilik Tacı</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">Büyüyü yapan kimi gösterirse ona saldırır. İsabet ettirdiği her yaratık fazladan [1] alır. Her turun sonunda bir Bilgelik kurtulma zarı atar.</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">Delilikle İşaretlenmiş</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">Tırtıklı Delilik Tacı'nın etkisindeki herkes önce bu yaratığa saldırır.</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">Psişik Baskı</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">Psişik Baskı Kullanıldı</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">Psişik Baskı bir sonraki turuna kadar kullanılamaz.</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">Psişik Baskı</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">Bu büyüye karşı kurtulma zarında dezavantajı vardır.</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">Paylaşılan Istırap</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">Paylaşılan Istırap</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">Kırık Zihin'in acısını paylaşır.</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">Derinleşmiş Kaynak</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">Dizginsiz Hezeyan'dan [1] (Büyücü seviyenin üç katı artı Zekâ değiştiricin).</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">Son Kırılma Kullanıldı</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">Son Kırılma uzun dinlenmeden sonra yenilenir.</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">Son Kırılma</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">Parçalanan bir zihne yakalandı.</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">Parçalanmış Dehşet</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">Bir Kırık Zihin'in çöküşünden Korkmuş. Kaçabildiği kadar uzağa kaçar.</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">Hezeyanın Hükümdarı</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">Deliliğin dışarı taşar. Tırtıklı Delilik Tacı'nı öğrenirsin: Delilik Tacı'nın sadece Hezeyan'dayken, 4 psişik hasar karşılığında yapabildiğin bir hali. Zekâsı 4 veya üstü olan her yaratıkta işler, konsantre olduğun sürece devam eder ve taçlı yaratığın her isabetine [1] ekler.&lt;br&gt;&lt;br&gt;Deliliği Yönelt'i de öğrenirsin: taçlı yaratığın kime saldıracağını seçen bir bonus eylem.</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">Psişik Kırbaç</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">Bunun isabet ettirdiği her yaratık fazladan [1] alır.</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">Hezeyan'dayken, her tur bir kez, bir Büyüleme okulu büyüsü ya da psişik hasar verip kurtulma zarı isteyen bir büyü yaptığında, ilk hedefinin kurtulma zarına dezavantaj vermek için 4 psişik hasar alabilirsin. Kırık Odak o büyüdeki konsantrasyonuna dokunmaz.&lt;br&gt;&lt;br&gt;Büyüyü yaparken sana sorulur. Tepkiler panelinden her zaman veya asla olarak ayarla.</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">Hezeyan'dayken, kendi özelliklerinden gelen dahil hasar aldığında, tepkini kullanarak [1] içindeki bir yaratığı bunu paylaşmaya zorlayabilirsin. Menzildeyse canını yakan yaratık seçilir, değilse en yakın düşman. Bir Zekâ kurtulma zarı atar ve başarısız olursa [2] veya aldığın hasarın yarısını alır, hangisi yüksekse.&lt;br&gt;&lt;br&gt;Diğer tepkiler gibi sana sorar. Tepkiler panelinden her zaman veya asla olarak ayarla.</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">Parçalanmış Zihnin Yücelişi</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">Derinleşmiş Kaynak: Hezeyan artık sana [1] verir (Büyücü seviyenin üç katı artı Zekâ değiştiricin).&lt;br&gt;&lt;br&gt;Emici Aşırı Yük: Kanla Beslenen Büyü ile büyütülmüş bir zarda 12 gelirse patlar ve bir d12 daha atılır, her patlama için Zekâ değiştiricin kadar can puanı kazanırsın.</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">Hezeyan'dayken yere yığılırsan zihnin dışarı doğru parçalanır. Bir başarısız ölüm kurtulma zarı alırsın ve [1] içindeki her düşman bir Bilgelik kurtulma zarı atar, başaramayan Korkmuş olur ve bir sonraki turunun sonuna kadar senden kaçar.&lt;br&gt;&lt;br&gt;Her uzun dinlenmede bir kez. Kendiliğinden olur: yere yığılmış bir karakter tepki sorusuna cevap veremez.</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">Az önce hasar aldın. [1] içindeki bir yaratığı bunu paylaşmaya zorla: bir Zekâ kurtulma zarı atar ve başarısız olursa [2] veya aldığın hasarın yarısını alır, hangisi yüksekse.</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">Az önce kendi büyün için kan ödedin. [1] içindeki bir yaratığı bunu paylaşmaya zorla: bir Zekâ kurtulma zarı atar ve başarısız olursa [2] veya ödediğin kanın yarısını alır, hangisi yüksekse.</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">Bu büyünün ilk hedefinin kurtulma zarına dezavantaj vermek için 4 psişik hasar al. Kırık Odak o büyüdeki konsantrasyonuna dokunmaz.</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1 zar</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">%d zar</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">en fazla %d CP</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d CP</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s hasar (önceden %d-%d)</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">hepsi isabet ederse %s</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">Kanla Beslenen Büyü&lt;br&gt;d%d yerine d%d: %s, %s&lt;br&gt;%s</content>
+</contentList>

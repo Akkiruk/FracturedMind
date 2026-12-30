@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">Escuela de la Mente Fracturada</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">Tu mente está agrietada, y la magia se cuela por las grietas. Las Mentes Fracturadas entregan su propia sangre y cordura a cambio de poder en bruto, y no siempre eligen quién sale herido.</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">Delirio</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">Usos de Delirio desatado. Se recupera con un descanso largo.</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">Delirio desatado</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">Deja entrar la locura durante 1 minuto. Obtienes [1] y Arcano de sangre funciona, pero los ataques contra ti tienen ventaja y tu concentración empieza a fallar.&lt;br&gt;&lt;br&gt;Termina antes si quedas incapacitado, o si uno de tus turnos acaba sin que hayas lanzado un conjuro o recibido daño.</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">Delirio desatado (espacio de conjuro)</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">¿No te quedan usos de Delirio? Gasta un espacio de conjuro de nivel 2 o superior para entrar de todos modos.</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">Terminar Delirio</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">Recobra la compostura y pon fin a Delirio desatado.</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">Delirio desatado</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">Los ataques contra ti tienen ventaja. Arcano de sangre está activo.&lt;br&gt;&lt;br&gt;Al final de cada uno de tus turnos, si te estás concentrando en un conjuro que no sea de locura, haz una tirada de salvación de Constitución (CD 10 + el nivel del conjuro) o pierdes la concentración.&lt;br&gt;&lt;br&gt;Termina si uno de tus turnos acaba sin que hayas lanzado un conjuro o recibido daño.</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">Reserva volátil</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">[1] de Delirio desatado (el doble de tu nivel de mago más tu modificador por Inteligencia). Lo que quede desaparece cuando termina Delirio.</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">Arcano de sangre</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">Mientras estás en Delirio desatado, puedes aumentar el tamaño de los dados de un conjuro de daño al lanzarlo: de d4 a d6, a d8, a d10 y a d12. Todos los dados de daño del conjuro suben a la vez.&lt;br&gt;&lt;br&gt;Cada tamaño cuesta sangre por cada dado: 2 de daño psíquico por dado por el primer tamaño, 3 más por el segundo, 4 por el tercero y 5 por el cuarto. Un tamaño en una bola de fuego de 8 dados cuesta 16. Se descuenta primero de los puntos de golpe temporales, ignora la resistencia y no puede romper tu concentración.&lt;br&gt;&lt;br&gt;Al lanzar el conjuro, elige cuántos tamaños en el aviso de reacción, u omítelo. Puedes poner cada opción en siempre o nunca en el panel de reacciones.</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">Psique marcada</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">Obtienes competencia en Intimidación y resistencia al daño psíquico.&lt;br&gt;&lt;br&gt;Tus conjuros de locura siempre están preparados: Fragmento mental, Susurros discordantes y Corona de la locura, y más a medida que subes de nivel.</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">Concentración fracturada</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">A tu mente agrietada le cuesta mantener un conjuro que no sea de locura.</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">Delirio desatado</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">Como acción adicional, entra en Delirio durante 1 minuto. Puedes hacerlo [1] veces por descanso largo (tu bonificador por competencia), y después gastando un espacio de conjuro de nivel 2 o superior.</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">Delirio alimentado</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">Delirio: usar una carga</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">Delirio: gastar un espacio de conjuro</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">Has lanzado un conjuro o recibido daño, así que tu Delirio aguanta. Si uno de tus turnos acaba sin ninguna de las dos cosas, Delirio termina.</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">Precio de sangre</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">Pagado en puntos de golpe para alimentar la locura de la Mente Fracturada.</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">Fragmento mental</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">Clava una púa de poder psíquico en la mente de una criatura. Si falla una tirada de salvación de Inteligencia, recibe [1] y resta 1d4 a sus tiradas de salvación hasta el final de tu siguiente turno.</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">Las próximas tiradas de salvación de esta criatura sufren un penalizador de 1d4.</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">Estática sináptica</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">Resta 1d6 a las tiradas de ataque y de salvación. Hace una tirada de salvación de Inteligencia al final de cada turno para librarse.</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">Estática sináptica</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">Una descarga de energía psíquica estalla en un radio de [1]. Las criaturas que fallan una tirada de salvación de Inteligencia reciben [2] y se les embotan las ideas, con un penalizador de 1d6 a los ataques y las tiradas de salvación durante un máximo de 10 turnos. Si la superan, reciben la mitad de daño y nada más.</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">Palabra de poder: dolor</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">Pronuncia una palabra que inunda de dolor a una criatura. Recibe [1] y, si tiene 100 puntos de golpe o menos, el dolor la atormenta hasta que supere una tirada de salvación de Constitución al final de uno de sus turnos.</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">Apenas puede moverse, y tiene desventaja en los ataques, en las pruebas de característica y en todas las tiradas de salvación excepto las de Constitución. Superar una tirada de salvación de Constitución al final de un turno le pone fin.</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">Romper la mente</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">Destroza la mente de una criatura. Recibe [1] y, si falla una tirada de salvación de Inteligencia, su Inteligencia y su Carisma se desploman y no puede lanzar conjuros. Repite la tirada de salvación al final de cada uno de sus turnos.</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">No puede lanzar conjuros, y su Inteligencia y su Carisma están por los suelos. Superar una tirada de salvación de Inteligencia al final de un turno le pone fin.</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">Terror abyecto</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">Llena de sus miedos más profundos la mente de todos los que estén en un radio de [1]. Las criaturas que fallan una tirada de salvación de Sabiduría reciben [2] y quedan asustadas; si la superan, reciben la mitad de daño.</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">Enemigos por doquier</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">Entra en la mente de una criatura y revuelve su noción de amigo y enemigo. Si falla una tirada de salvación de Inteligencia, trata como enemigas a todas las criaturas que la rodean, incluidos sus propios aliados y tú.&lt;br&gt;&lt;br&gt;Cada vez que recibe daño puede repetir la tirada de salvación, y si la supera termina el efecto.</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">Corona dentada de la locura</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">Corona de la locura, alterada por tu Delirio. Te cuesta 4 de daño psíquico además del espacio de conjuro. Solo se puede lanzar en Delirio.&lt;br&gt;&lt;br&gt;Funciona con cualquier criatura que tenga Inteligencia 4 o más, dura mientras mantengas la concentración, y cada criatura a la que golpee el objetivo coronado recibe [1] adicional. Usa Dirigir la locura para elegir a por quién va.</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">Dirigir la locura</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">Marca a una criatura. Cualquiera que esté bajo tu Corona dentada de la locura irá primero a por ella hasta tu siguiente turno.</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">Arcano de sangre</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">Arcano de sangre: +1 tamaño de dado</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">Arcano de sangre ha aumentado los dados de daño de este conjuro hasta un tamaño.</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">Arcano de sangre: +2 tamaños de dado</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">Arcano de sangre ha aumentado los dados de daño de este conjuro hasta dos tamaños.</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">Arcano de sangre: +3 tamaños de dado</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">Arcano de sangre ha aumentado los dados de daño de este conjuro hasta tres tamaños.</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">Arcano de sangre: +4 tamaños de dado</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">Arcano de sangre ha aumentado los dados de daño de este conjuro hasta cuatro tamaños.</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">Arcano de sangre
+de d4 a d6: 2 PG por dado</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">Cada d4 que este conjuro tira para el daño se convierte en un d6. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">Arcano de sangre
+de d4 a d8: 5 PG por dado</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">Cada d4 que este conjuro tira para el daño se convierte en un d8. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">Arcano de sangre
+de d4 a d10: 9 PG por dado</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">Cada d4 que este conjuro tira para el daño se convierte en un d10. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">Arcano de sangre
+de d4 a d12: 14 PG por dado</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">Cada d4 que este conjuro tira para el daño se convierte en un d12. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">Arcano de sangre
+de d6 a d8: 2 PG por dado</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">Cada d6 que este conjuro tira para el daño se convierte en un d8. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">Arcano de sangre
+de d6 a d10: 5 PG por dado</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">Cada d6 que este conjuro tira para el daño se convierte en un d10. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">Arcano de sangre
+de d6 a d12: 9 PG por dado</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">Cada d6 que este conjuro tira para el daño se convierte en un d12. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">Arcano de sangre
+de d8 a d10: 2 PG por dado</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">Cada d8 que este conjuro tira para el daño se convierte en un d10. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">Arcano de sangre
+de d8 a d12: 5 PG por dado</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">Cada d8 que este conjuro tira para el daño se convierte en un d12. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">Arcano de sangre
+de d10 a d12: 2 PG por dado</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">Cada d10 que este conjuro tira para el daño se convierte en un d12. Los conjuros con más de un tamaño de dado preguntan una vez por cada uno. Un dado cuesta 2 PG por subir un tamaño, 5 por dos, 9 por tres y 14 por cuatro, y se paga cuando el conjuro surte efecto. Los puntos de golpe temporales se gastan primero.</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">Enemigos por doquier</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">No distingue a los amigos de los enemigos y trata a todas las criaturas como enemigas. Repite la tirada de salvación de Inteligencia cada vez que recibe daño.</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">Corona dentada de la locura</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">Ataca a quien le señale el lanzador. Cada criatura a la que golpea recibe [1] adicional. Hace una tirada de salvación de Sabiduría al final de cada turno.</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">En el punto de mira de la locura</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">Cualquiera que esté bajo una Corona dentada de la locura irá primero a por esta criatura.</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">Presión psíquica</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">Presión psíquica usada</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">Presión psíquica está gastada hasta tu siguiente turno.</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">Presión psíquica</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">Tiene desventaja en su tirada de salvación contra este conjuro.</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">Agonía compartida</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">Agonía compartida</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">Comparte el dolor de la Mente Fracturada.</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">Reserva profunda</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">[1] de Delirio desatado (el triple de tu nivel de mago más tu modificador por Inteligencia).</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">Fractura final gastada</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">Fractura final se recupera tras un descanso largo.</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">Fractura final</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">Alcanzado por una mente que se hace añicos.</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">Terror de la mente rota</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">El derrumbe de una Mente Fracturada lo ha dejado asustado. Huye tan lejos como puede.</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">Soberanía del Delirio</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">Tu locura se desborda. Aprendes Corona dentada de la locura, una versión de Corona de la locura que solo puedes lanzar en Delirio, a cambio de 4 de daño psíquico. Funciona con cualquier criatura que tenga Inteligencia 4 o más, dura mientras mantengas la concentración y añade [1] a cada golpe que acierte la criatura coronada.&lt;br&gt;&lt;br&gt;También aprendes Dirigir la locura, una acción adicional que elige a por quién va la criatura coronada.</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">Latigazo psíquico</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">Cada criatura a la que golpea recibe [1] adicional.</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">Mientras estás en Delirio, una vez por turno, cuando lanzas un conjuro de encantamiento o un conjuro que inflige daño psíquico y exige una tirada de salvación, puedes recibir 4 de daño psíquico para que su primer objetivo tenga desventaja en la tirada. Concentración fracturada no afecta a tu concentración en ese conjuro.&lt;br&gt;&lt;br&gt;Se te pregunta al lanzarlo. Ponlo en siempre o nunca en el panel de reacciones.</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">Mientras estás en Delirio, cuando recibes daño, incluido el de tus propios rasgos, puedes usar tu reacción para hacer que una criatura a [1] o menos lo comparta. Se elige a la criatura que te hizo daño si está dentro del alcance, y si no, al enemigo más cercano. Hace una tirada de salvación de Inteligencia y, si falla, recibe [2] o la mitad del daño que recibiste, lo que sea mayor.&lt;br&gt;&lt;br&gt;Te pregunta como cualquier otra reacción. Ponla en siempre o nunca en el panel de reacciones.</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">Apoteosis de la mente destrozada</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">Reserva profunda: Delirio te da [1] en su lugar (el triple de tu nivel de mago más tu modificador por Inteligencia).&lt;br&gt;&lt;br&gt;Sobrecarga drenante: un 12 en un dado mejorado por Arcano de sangre explota en otro d12, y recuperas tantos puntos de golpe como tu modificador por Inteligencia por cada uno.</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">Cuando caes mientras estás en Delirio, tu mente estalla hacia fuera. Sufres un fallo en las tiradas de salvación contra muerte, y todos los enemigos a [1] o menos hacen una tirada de salvación de Sabiduría o quedan asustados y huyen de ti hasta el final de su siguiente turno.&lt;br&gt;&lt;br&gt;Una vez por descanso largo. Ocurre solo: un personaje caído no puede responder a una reacción.</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">Acabas de recibir daño. Haz que una criatura a [1] o menos lo comparta: hace una tirada de salvación de Inteligencia y, si falla, recibe [2] o la mitad del daño que recibiste, lo que sea mayor.</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">Acabas de pagar con sangre tu propia magia. Haz que una criatura a [1] o menos lo comparta: hace una tirada de salvación de Inteligencia y, si falla, recibe [2] o la mitad de la sangre que pagaste, lo que sea mayor.</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">Recibe 4 de daño psíquico para que el primer objetivo de este conjuro tenga desventaja en su tirada de salvación. Concentración fracturada no afecta a tu concentración en él.</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1 dado</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">%d dados</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">hasta %d PG</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d PG</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s de daño (antes %d-%d)</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">%s si todos aciertan</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">Arcano de sangre&lt;br&gt;de d%d a d%d: %s, %s&lt;br&gt;%s</content>
+</contentList>

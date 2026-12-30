@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">Escola da Mente Fraturada</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">Sua mente está rachada, e a magia jorra pelas rachaduras. Mentes Fraturadas trocam o próprio sangue e a própria sanidade por poder bruto, e nem sempre escolhem quem se machuca.</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">Delírio</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">Usos de Delírio Desenfreado. Volta com um descanso longo.</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">Delírio Desenfreado</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">Deixe a loucura entrar por 1 minuto. Você recebe [1] e o Arcano de Sangue funciona, mas ataques contra você têm vantagem e a sua concentração começa a escapar.&lt;br&gt;&lt;br&gt;Acaba antes se você ficar incapacitado, ou se um turno seu terminar sem você conjurar uma magia ou sofrer dano.</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">Delírio Desenfreado (Espaço de Magia)</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">Acabaram os usos de Delírio? Gaste um espaço de magia de 2º nível ou superior para entrar mesmo assim.</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">Encerrar Delírio</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">Recomponha-se e encerre o Delírio Desenfreado.</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">Delírio Desenfreado</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">Ataques contra você têm vantagem. O Arcano de Sangue está ativo.&lt;br&gt;&lt;br&gt;No fim de cada um dos seus turnos, se você estiver se concentrando em uma magia que não seja de Loucura, faça um teste de resistência de Constituição (CD 10 + o nível da magia) ou perca a concentração.&lt;br&gt;&lt;br&gt;Acaba se um turno seu terminar sem você conjurar uma magia ou sofrer dano.</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">Reserva Volátil</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">[1] do Delírio Desenfreado (o dobro do seu nível de Mago mais o seu modificador de Inteligência). O que sobrar some quando o Delírio acaba.</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">Arcano de Sangue</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">Durante o Delírio Desenfreado, você pode aumentar o tamanho dos dados de uma magia de dano ao conjurá-la: de d4 para d6, d8, d10 e d12. Todos os dados de dano da magia sobem juntos.&lt;br&gt;&lt;br&gt;Cada tamanho custa sangue por dado: 2 de dano psíquico por dado pelo primeiro tamanho, mais 3 pelo segundo, 4 pelo terceiro e 5 pelo quarto. Um tamanho em uma bola de fogo de 8 dados custa 16. Sai primeiro dos pontos de vida temporários, ignora resistência e não pode quebrar a sua concentração.&lt;br&gt;&lt;br&gt;Ao conjurar, escolha quantos tamanhos no aviso de reação, ou pule. Cada opção pode ser definida como sempre ou nunca no painel de Reações.</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">Psique Marcada</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">Você recebe proficiência em Intimidação e resistência a dano psíquico.&lt;br&gt;&lt;br&gt;Suas magias de Loucura estão sempre preparadas: Fragmento Mental, Sussurros Dissonantes e Coroa da Loucura, e outras conforme você sobe de nível.</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">Concentração Fraturada</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">Sua mente rachada luta para manter uma magia que não seja de loucura.</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">Delírio Desenfreado</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">Como ação bônus, entre em Delírio por 1 minuto. Você pode fazer isso [1] vezes por descanso longo (seu Bônus de Proficiência), e depois disso gastando um espaço de magia de 2º nível ou superior.</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">Delírio Alimentado</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">Delírio: Usar uma Carga</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">Delírio: Gastar um Espaço de Magia</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">Você conjurou uma magia ou sofreu dano, então o seu Delírio continua. Se um dos seus turnos terminar sem nenhum dos dois, o Delírio acaba.</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">Preço de Sangue</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">Pago em pontos de vida para alimentar a loucura da Mente Fraturada.</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">Fragmento Mental</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">Crave um espinho de poder psíquico na mente de uma criatura. Se falhar em um teste de resistência de Inteligência, ela sofre [1] e subtrai 1d4 dos testes de resistência até o fim do seu próximo turno.</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">Os próximos testes de resistência desta criatura sofrem 1d4 de penalidade.</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">Estática Sináptica</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">Subtrai 1d6 das jogadas de ataque e dos testes de resistência. Faz um teste de resistência de Inteligência no fim de cada turno para se livrar.</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">Estática Sináptica</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">Energia psíquica explode em um raio de [1]. Criaturas que falham em um teste de resistência de Inteligência sofrem [2] e ficam com os pensamentos confusos, com 1d6 de penalidade em ataques e testes de resistência por até 10 turnos. Se passarem, sofrem metade do dano e mais nada.</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">Palavra de Poder: Dor</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">Diga uma palavra que inunda uma criatura de dor. Ela sofre [1] e, se tiver 100 pontos de vida ou menos, fica tomada pela dor até passar em um teste de resistência de Constituição no fim de um dos turnos dela.</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">Mal consegue se mover, com desvantagem em ataques, testes de habilidade e todos os testes de resistência, menos os de Constituição. Passar em um teste de resistência de Constituição no fim de um turno acaba com isso.</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">Enfraquecer o Intelecto</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">Despedace a mente de uma criatura. Ela sofre [1] e, se falhar em um teste de resistência de Inteligência, a Inteligência e o Carisma dela desabam e ela não pode conjurar magias. Ela repete o teste no fim de cada um dos turnos dela.</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">Não pode conjurar magias, e a Inteligência e o Carisma estão arruinados. Passar em um teste de resistência de Inteligência no fim de um turno acaba com isso.</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">Encarnação Fantasmagórica</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">Encha a mente de tudo em um raio de [1] com os medos mais profundos. Criaturas que falham em um teste de resistência de Sabedoria sofrem [2] e ficam Amedrontadas; se passarem, sofrem metade do dano.</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">Inimigos Abundantes</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">Entre na mente de uma criatura e embaralhe a noção dela de amigo e inimigo. Se falhar em um teste de resistência de Inteligência, ela trata todas as criaturas ao redor como inimigas, incluindo os próprios aliados e você.&lt;br&gt;&lt;br&gt;Sempre que sofre dano ela pode repetir o teste, e o efeito acaba se ela passar.</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">Coroa Dentada da Loucura</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">Coroa da Loucura, alterada pelo seu Delírio. Custa a você 4 de dano psíquico além do espaço de magia. Só pode ser conjurada em Delírio.&lt;br&gt;&lt;br&gt;Funciona em qualquer criatura com Inteligência 4 ou mais, dura enquanto você mantiver a concentração, e toda criatura que o alvo coroado acerta sofre [1] extra. Use Apontar a Loucura para escolher quem ele ataca.</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">Apontar a Loucura</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">Marque uma criatura. Quem estiver sob a sua Coroa Dentada da Loucura vai atrás dela primeiro até o seu próximo turno.</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">Arcano de Sangue</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">Arcano de Sangue: +1 tamanho de dado</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">O Arcano de Sangue aumentou os dados de dano desta magia em até um tamanho.</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">Arcano de Sangue: +2 tamanhos de dado</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">O Arcano de Sangue aumentou os dados de dano desta magia em até dois tamanhos.</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">Arcano de Sangue: +3 tamanhos de dado</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">O Arcano de Sangue aumentou os dados de dano desta magia em até três tamanhos.</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">Arcano de Sangue: +4 tamanhos de dado</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">O Arcano de Sangue aumentou os dados de dano desta magia em até quatro tamanhos.</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">Arcano de Sangue
+de d4 para d6: 2 PV por dado</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">Cada d4 que esta magia rola para o dano vira um d6. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">Arcano de Sangue
+de d4 para d8: 5 PV por dado</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">Cada d4 que esta magia rola para o dano vira um d8. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">Arcano de Sangue
+de d4 para d10: 9 PV por dado</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">Cada d4 que esta magia rola para o dano vira um d10. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">Arcano de Sangue
+de d4 para d12: 14 PV por dado</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">Cada d4 que esta magia rola para o dano vira um d12. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">Arcano de Sangue
+de d6 para d8: 2 PV por dado</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">Cada d6 que esta magia rola para o dano vira um d8. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">Arcano de Sangue
+de d6 para d10: 5 PV por dado</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">Cada d6 que esta magia rola para o dano vira um d10. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">Arcano de Sangue
+de d6 para d12: 9 PV por dado</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">Cada d6 que esta magia rola para o dano vira um d12. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">Arcano de Sangue
+de d8 para d10: 2 PV por dado</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">Cada d8 que esta magia rola para o dano vira um d10. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">Arcano de Sangue
+de d8 para d12: 5 PV por dado</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">Cada d8 que esta magia rola para o dano vira um d12. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">Arcano de Sangue
+de d10 para d12: 2 PV por dado</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">Cada d10 que esta magia rola para o dano vira um d12. Magias com mais de um tamanho de dado perguntam uma vez para cada um. Um dado custa 2 PV para subir um tamanho, 5 para dois, 9 para três e 14 para quatro, pagos quando a magia faz efeito. Os pontos de vida temporários vão primeiro.</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">Inimigos Abundantes</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">Não distingue amigo de inimigo e trata todas as criaturas como inimigas. Repete o teste de resistência de Inteligência sempre que sofre dano.</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">Coroa Dentada da Loucura</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">Ataca quem o conjurador apontar. Toda criatura que acerta sofre [1] extra. Faz um teste de resistência de Sabedoria no fim de cada turno.</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">Na Mira da Loucura</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">Quem estiver sob uma Coroa Dentada da Loucura vai atrás desta criatura primeiro.</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">Pressão Psíquica</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">Pressão Psíquica Usada</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">A Pressão Psíquica já foi usada e só volta no seu próximo turno.</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">Pressão Psíquica</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">Tem desvantagem no teste de resistência contra esta magia.</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">Agonia Compartilhada</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">Agonia Compartilhada</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">Compartilha a dor da Mente Fraturada.</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">Reserva Profunda</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">[1] do Delírio Desenfreado (o triplo do seu nível de Mago mais o seu modificador de Inteligência).</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">Fratura Final Gasta</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">A Fratura Final volta depois de um descanso longo.</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">Fratura Final</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">Pego por uma mente que se despedaça.</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">Terror da Mente Despedaçada</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">Amedrontado pelo colapso de uma Mente Fraturada. Corre para o mais longe que puder.</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">Soberania do Delírio</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">Sua loucura transborda. Você aprende Coroa Dentada da Loucura, uma versão da Coroa da Loucura que só pode ser conjurada em Delírio, ao custo de 4 de dano psíquico. Funciona em qualquer criatura com Inteligência 4 ou mais, dura enquanto você mantiver a concentração e soma [1] a cada golpe que a criatura coroada acerta.&lt;br&gt;&lt;br&gt;Você também aprende Apontar a Loucura, uma ação bônus que escolhe quem a criatura coroada ataca.</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">Chicotada Psíquica</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">Toda criatura que esta acerta sofre [1] extra.</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">Durante o Delírio, uma vez por turno, quando você conjura uma magia de Encantamento ou uma magia que causa dano psíquico e pede um teste de resistência, você pode sofrer 4 de dano psíquico para dar desvantagem no teste ao primeiro alvo dela. A Concentração Fraturada não mexe com a sua concentração nessa magia.&lt;br&gt;&lt;br&gt;O jogo pergunta quando você conjura. Defina como sempre ou nunca no painel de Reações.</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">Durante o Delírio, quando você sofre dano, inclusive das suas próprias características, pode usar a sua reação para fazer uma criatura a até [1] compartilhá-lo. A criatura que feriu você é escolhida se estiver ao alcance; se não, o inimigo mais próximo. Ela faz um teste de resistência de Inteligência e, se falhar, sofre [2] ou metade do dano que você sofreu, o que for maior.&lt;br&gt;&lt;br&gt;O jogo pergunta como em qualquer outra reação. Defina como sempre ou nunca no painel de Reações.</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">Apoteose da Mente Despedaçada</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">Reserva Profunda: o Delírio dá a você [1] em vez do valor normal (o triplo do seu nível de Mago mais o seu modificador de Inteligência).&lt;br&gt;&lt;br&gt;Sobrecarga Drenante: um 12 em um dado aprimorado pelo Arcano de Sangue explode em outro d12, e você recupera pontos de vida iguais ao seu modificador de Inteligência por cada um.</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">Quando você cai durante o Delírio, sua mente se despedaça para fora. Você sofre uma falha nos testes de resistência contra a morte, e todo inimigo a até [1] faz um teste de resistência de Sabedoria ou fica amedrontado e foge de você até o fim do próximo turno dele.&lt;br&gt;&lt;br&gt;Uma vez por descanso longo. Acontece sozinho: um personagem caído não pode responder a uma reação.</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">Você acabou de sofrer dano. Faça uma criatura a até [1] compartilhá-lo: ela faz um teste de resistência de Inteligência e, se falhar, sofre [2] ou metade do dano que você sofreu, o que for maior.</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">Você acabou de pagar com sangue pela sua própria magia. Faça uma criatura a até [1] compartilhar isso: ela faz um teste de resistência de Inteligência e, se falhar, sofre [2] ou metade do sangue que você pagou, o que for maior.</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">Sofra 4 de dano psíquico para dar ao primeiro alvo desta magia desvantagem no teste de resistência. A Concentração Fraturada não mexe com a sua concentração nela.</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1 dado</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">%d dados</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">até %d PV</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d PV</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s de dano (era %d-%d)</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">%s se todos acertarem</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">Arcano de Sangue&lt;br&gt;de d%d para d%d: %s, %s&lt;br&gt;%s</content>
+</contentList>

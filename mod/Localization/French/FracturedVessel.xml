@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">École de l'Esprit fracturé</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">Votre esprit est fissuré, et la magie se déverse par les fissures. Les Esprits fracturés échangent leur propre sang et leur raison contre de la puissance brute, et ne choisissent pas toujours qui en souffre.</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">Délire</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">Utilisations de Délire déchaîné. Elles reviennent après un repos long.</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">Délire déchaîné</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">Laissez entrer la folie pendant 1 minute. Vous gagnez [1] et Arcanes sanglants fonctionne, mais les attaques contre vous ont l'avantage et votre concentration commence à flancher.&lt;br&gt;&lt;br&gt;Se termine plus tôt si vous êtes neutralisé, ou si un de vos tours se termine sans que vous ayez lancé un sort ou subi des dégâts.</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">Délire déchaîné (emplacement de sort)</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">Plus d'utilisations de Délire ? Brûlez un emplacement de sort de niveau 2 ou plus pour y aller quand même.</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">Mettre fin au Délire</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">Reprenez vos esprits et mettez fin à Délire déchaîné.</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">Délire déchaîné</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">Les attaques contre vous ont l'avantage. Arcanes sanglants est actif.&lt;br&gt;&lt;br&gt;À la fin de chacun de vos tours, si vous vous concentrez sur un sort qui n'est pas un sort de Folie, faites un jet de sauvegarde de Constitution (DD 10 + le niveau du sort) ou perdez votre concentration.&lt;br&gt;&lt;br&gt;Se termine si un de vos tours se termine sans que vous ayez lancé un sort ou subi des dégâts.</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">Réservoir instable</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">[1] grâce à Délire déchaîné (deux fois votre niveau de magicien plus votre modificateur d'Intelligence). Ce qu'il en reste disparaît à la fin du Délire.</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">Arcanes sanglants</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">Pendant Délire déchaîné, vous pouvez augmenter la taille des dés d'un sort de dégâts quand vous le lancez : d4 à d6 à d8 à d10 à d12. Tous les dés de dégâts du sort augmentent ensemble.&lt;br&gt;&lt;br&gt;Chaque taille coûte du sang pour chaque dé : 2 dégâts psychiques par dé pour la première taille, 3 de plus pour la deuxième, 4 pour la troisième et 5 pour la quatrième. Une taille sur une boule de feu à 8 dés coûte 16. Ça se prend d'abord sur les points de vie temporaires, ça ignore la résistance et ça ne peut pas rompre votre concentration.&lt;br&gt;&lt;br&gt;Quand vous lancez le sort, choisissez le nombre de tailles dans la fenêtre de réaction, ou passez. Chaque choix peut être réglé sur toujours ou jamais dans le panneau des réactions.</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">Psyché balafrée</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">Vous gagnez la maîtrise d'Intimidation et la résistance aux dégâts psychiques.&lt;br&gt;&lt;br&gt;Vos sorts de Folie sont toujours préparés : Piqûre mentale, Murmures dissonants et Couronne du dément, puis d'autres en montant de niveau.</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">Concentration fracturée</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">Votre esprit fissuré lutte pour garder un sort qui n'est pas de la folie.</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">Délire déchaîné</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">Par une action bonus, entrez en Délire pendant 1 minute. Vous pouvez le faire [1] fois par repos long (votre bonus de maîtrise), et ensuite en dépensant un emplacement de sort de niveau 2 ou plus.</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">Délire nourri</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">Délire : utiliser une charge</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">Délire : brûler un emplacement de sort</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">Vous avez lancé un sort ou subi des dégâts, donc votre Délire tient. Si un de vos tours se termine sans l'un ni l'autre, le Délire prend fin.</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">Prix du sang</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">Payé en points de vie pour nourrir la folie de l'Esprit fracturé.</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">Piqûre mentale</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">Enfoncez une pointe d'énergie psychique dans l'esprit d'une créature. Si elle rate un jet de sauvegarde d'Intelligence, elle subit [1] et soustrait 1d4 de ses jets de sauvegarde jusqu'à la fin de votre prochain tour.</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">Les prochains jets de sauvegarde de cette créature ont un malus de 1d4.</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">Perturbations synaptiques</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">Soustrait 1d6 des jets d'attaque et des jets de sauvegarde. Fait un jet de sauvegarde d'Intelligence à la fin de chaque tour pour s'en débarrasser.</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">Perturbations synaptiques</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">De l'énergie psychique explose dans un rayon de [1]. Les créatures qui ratent un jet de sauvegarde d'Intelligence subissent [2] et ont les idées embrouillées, avec un malus de 1d6 aux attaques et aux jets de sauvegarde pendant 10 tours au maximum. En cas de réussite, elles subissent la moitié et rien d'autre.</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">Mot de pouvoir douloureux</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">Prononcez un mot qui submerge une créature de douleur. Elle subit [1], et s'il lui reste 100 points de vie ou moins, elle se tord de douleur jusqu'à ce qu'elle réussisse un jet de sauvegarde de Constitution à la fin d'un de ses tours.</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">Peut à peine bouger, avec un désavantage aux attaques, aux tests de caractéristique et à tous les jets de sauvegarde sauf ceux de Constitution. Un jet de sauvegarde de Constitution à la fin de chaque tour y met fin.</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">Esprit faible</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">Brisez l'esprit d'une créature. Elle subit [1], et si elle rate un jet de sauvegarde d'Intelligence, son Intelligence et son Charisme s'effondrent et elle ne peut plus lancer de sorts. Elle refait le jet à la fin de chacun de ses tours.</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">Ne peut pas lancer de sorts, l'Intelligence et le Charisme sont en ruine. Un jet de sauvegarde d'Intelligence à la fin de chaque tour y met fin.</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">Ennemi subconscient</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">Remplissez l'esprit de tout ce qui se trouve dans un rayon de [1] de ses peurs les plus profondes. Les créatures qui ratent un jet de sauvegarde de Sagesse subissent [2] et sont effrayées, celles qui le réussissent subissent la moitié.</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">Ennemis à foison</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">Plongez dans l'esprit d'une créature et brouillez sa notion d'ami et d'ennemi. Si elle rate un jet de sauvegarde d'Intelligence, elle traite toutes les créatures autour d'elle comme des ennemis, ses propres alliés et vous compris.&lt;br&gt;&lt;br&gt;À chaque fois qu'elle subit des dégâts, elle peut refaire le jet, et une réussite met fin à l'effet.</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">Couronne du dément acérée</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">Couronne du dément, détournée par votre Délire. Vous coûte 4 dégâts psychiques en plus de l'emplacement de sort. Ne peut être lancée qu'en Délire.&lt;br&gt;&lt;br&gt;Marche sur toutes les créatures avec 4 ou plus en Intelligence, dure tant que vous restez concentré, et toutes les créatures que la cible couronnée touche subissent [1] en plus. Utilisez Diriger la folie pour choisir à qui elle s'en prend.</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">Diriger la folie</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">Marquez une créature. Tous ceux qui sont sous votre Couronne du dément acérée s'en prennent à elle en premier jusqu'à votre prochain tour.</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">Arcanes sanglants</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">Arcanes sanglants : +1 taille de dé</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">Arcanes sanglants a augmenté les dés de dégâts de ce sort d'une taille au maximum.</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">Arcanes sanglants : +2 tailles de dé</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">Arcanes sanglants a augmenté les dés de dégâts de ce sort de deux tailles au maximum.</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">Arcanes sanglants : +3 tailles de dé</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">Arcanes sanglants a augmenté les dés de dégâts de ce sort de trois tailles au maximum.</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">Arcanes sanglants : +4 tailles de dé</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">Arcanes sanglants a augmenté les dés de dégâts de ce sort de quatre tailles au maximum.</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">Arcanes sanglants
+d4 à d6 : 2 PV par dé</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">Chaque d4 que ce sort lance pour les dégâts devient un d6. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">Arcanes sanglants
+d4 à d8 : 5 PV par dé</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">Chaque d4 que ce sort lance pour les dégâts devient un d8. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">Arcanes sanglants
+d4 à d10 : 9 PV par dé</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">Chaque d4 que ce sort lance pour les dégâts devient un d10. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">Arcanes sanglants
+d4 à d12 : 14 PV par dé</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">Chaque d4 que ce sort lance pour les dégâts devient un d12. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">Arcanes sanglants
+d6 à d8 : 2 PV par dé</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">Chaque d6 que ce sort lance pour les dégâts devient un d8. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">Arcanes sanglants
+d6 à d10 : 5 PV par dé</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">Chaque d6 que ce sort lance pour les dégâts devient un d10. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">Arcanes sanglants
+d6 à d12 : 9 PV par dé</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">Chaque d6 que ce sort lance pour les dégâts devient un d12. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">Arcanes sanglants
+d8 à d10 : 2 PV par dé</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">Chaque d8 que ce sort lance pour les dégâts devient un d10. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">Arcanes sanglants
+d8 à d12 : 5 PV par dé</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">Chaque d8 que ce sort lance pour les dégâts devient un d12. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">Arcanes sanglants
+d10 à d12 : 2 PV par dé</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">Chaque d10 que ce sort lance pour les dégâts devient un d12. Les sorts avec plusieurs tailles de dés demandent une fois pour chacune. Un dé coûte 2 PV pour une taille de plus, 5 pour deux, 9 pour trois et 14 pour quatre, payés quand le sort touche. Les points de vie temporaires partent en premier.</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">Ennemis à foison</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">Ne distingue plus les amis des ennemis et traite toutes les créatures comme des ennemis. Refait le jet de sauvegarde d'Intelligence à chaque fois que la victime subit des dégâts.</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">Couronne du dément acérée</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">Attaque la créature que le lanceur lui désigne. Toutes les créatures touchées subissent [1] en plus. Fait un jet de sauvegarde de Sagesse à la fin de chaque tour.</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">Marqué par la folie</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">Tous ceux qui sont sous une Couronne du dément acérée s'en prennent à cette créature en premier.</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">Pression psychique</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">Pression psychique utilisée</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">Pression psychique est épuisée jusqu'à votre prochain tour.</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">Pression psychique</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">A un désavantage à son jet de sauvegarde contre ce sort.</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">Agonie partagée</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">Agonie partagée</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">Partage la douleur de l'Esprit fracturé.</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">Réservoir approfondi</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">[1] grâce à Délire déchaîné (trois fois votre niveau de magicien plus votre modificateur d'Intelligence).</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">Fracture finale épuisée</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">Fracture finale revient après un repos long.</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">Fracture finale</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">Pris dans un esprit qui vole en éclats.</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">Terreur brisée</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">Effrayé par l'effondrement d'un Esprit fracturé. Fuit aussi loin que possible.</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">Souverain du Délire</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">Votre folie déborde. Vous apprenez Couronne du dément acérée, une version de Couronne du dément que vous ne pouvez lancer qu'en Délire, pour 4 dégâts psychiques. Elle marche sur toutes les créatures avec 4 ou plus en Intelligence, dure tant que vous restez concentré, et ajoute [1] à chaque coup porté par la créature couronnée.&lt;br&gt;&lt;br&gt;Vous apprenez aussi Diriger la folie, une action bonus qui choisit à qui s'en prend la créature couronnée.</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">Fouet psychique</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">Toutes les créatures que celle-ci touche subissent [1] en plus.</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">En Délire, une fois par tour, quand vous lancez un sort d'enchantement, ou un sort qui inflige des dégâts psychiques et demande un jet de sauvegarde, vous pouvez subir 4 dégâts psychiques pour donner à sa première cible un désavantage à ce jet. Concentration fracturée laisse tranquille votre concentration sur ce sort.&lt;br&gt;&lt;br&gt;On vous le demande quand vous lancez le sort. Réglez-le sur toujours ou jamais dans le panneau des réactions.</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">En Délire, quand vous subissez des dégâts, même à cause de vos propres capacités, vous pouvez utiliser votre réaction pour les faire partager à une créature à [1] ou moins. C'est la créature qui vous a blessé si elle est à portée, sinon l'ennemi le plus proche. Elle fait un jet de sauvegarde d'Intelligence et, en cas d'échec, subit [2] ou la moitié des dégâts que vous avez subis, selon ce qui est le plus élevé.&lt;br&gt;&lt;br&gt;On vous le demande comme pour n'importe quelle réaction. Réglez-le sur toujours ou jamais dans le panneau des réactions.</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">Apothéose de l'Esprit brisé</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">Réservoir approfondi : le Délire vous donne [1] à la place (trois fois votre niveau de magicien plus votre modificateur d'Intelligence).&lt;br&gt;&lt;br&gt;Surcharge siphonnante : un 12 sur un dé amélioré par Arcanes sanglants explose en un autre d12, et vous récupérez à chaque fois un nombre de points de vie égal à votre modificateur d'Intelligence.</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">Quand vous tombez pendant le Délire, votre esprit vole en éclats autour de vous. Vous subissez un échec au jet de sauvegarde contre la mort, et tous les ennemis à [1] ou moins font un jet de sauvegarde de Sagesse ; ceux qui le ratent sont effrayés et vous fuient jusqu'à la fin de leur prochain tour.&lt;br&gt;&lt;br&gt;Une fois par repos long. Ça se fait tout seul : un personnage à terre ne peut pas répondre à une réaction.</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">Vous venez de subir des dégâts. Faites-les partager à une créature à [1] ou moins : elle fait un jet de sauvegarde d'Intelligence et, en cas d'échec, subit [2] ou la moitié des dégâts que vous avez subis, selon ce qui est le plus élevé.</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">Vous venez de payer votre propre magie avec votre sang. Faites partager ça à une créature à [1] ou moins : elle fait un jet de sauvegarde d'Intelligence et, en cas d'échec, subit [2] ou la moitié du sang que vous avez payé, selon ce qui est le plus élevé.</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">Subissez 4 dégâts psychiques pour donner à la première cible de ce sort un désavantage à son jet de sauvegarde. Concentration fracturée laisse tranquille votre concentration sur ce sort.</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1 dé</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">%d dés</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">jusqu'à %d PV</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d PV</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s dégâts (avant : %d-%d)</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">%s si tout touche</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">Arcanes sanglants&lt;br&gt;d%d à d%d : %s, %s&lt;br&gt;%s</content>
+</contentList>

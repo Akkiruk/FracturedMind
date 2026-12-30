@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">부서진 정신 학파</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">정신에 금이 갔고, 그 틈으로 마법이 쏟아져 나옵니다. 부서진 정신의 위저드는 자신의 피와 온전한 정신을 순수한 힘과 맞바꾸며, 누가 다칠지 늘 고를 수 있는 것은 아닙니다.</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">착란</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">해방된 착란의 사용 횟수입니다. 긴 휴식을 취하면 회복됩니다.</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">해방된 착란</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">1분 동안 광기를 받아들입니다. [1]을(를) 얻고 피로 태우는 비전이 작동하지만, 자신에 대한 공격이 유리 보정을 받고 집중이 흔들리기 시작합니다.&lt;br&gt;&lt;br&gt;행동불능 상태가 되거나, 주문을 시전하지도 피해를 입지도 않은 채 자신의 턴이 끝나면 일찍 종료됩니다.</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">해방된 착란 (주문 슬롯)</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">착란 사용 횟수가 떨어졌나요? 2레벨 이상의 주문 슬롯을 태우면 그래도 들어갈 수 있습니다.</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">착란 끝내기</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">정신을 가다듬고 해방된 착란을 끝냅니다.</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">해방된 착란</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">자신에 대한 공격이 유리 보정을 받습니다. 피로 태우는 비전이 활성화되어 있습니다.&lt;br&gt;&lt;br&gt;자신의 턴이 끝날 때마다 광기 주문이 아닌 주문에 집중하고 있다면 건강 내성 굴림(난이도 10 + 주문 레벨)을 하며, 실패하면 집중이 끊깁니다.&lt;br&gt;&lt;br&gt;주문을 시전하지도 피해를 입지도 않은 채 자신의 턴이 끝나면 종료됩니다.</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">불안정한 저장고</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">해방된 착란으로 얻은 [1]입니다(위저드 레벨의 두 배 + 지능 보정치). 착란이 끝나면 남은 것은 모두 사라집니다.</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">피로 태우는 비전</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">해방된 착란 중에는 피해를 입히는 주문을 시전할 때 주사위 크기를 키울 수 있습니다. d4에서 d6, d8, d10, d12 순으로 커지며, 그 주문의 피해 주사위가 모두 함께 커집니다.&lt;br&gt;&lt;br&gt;한 단계 키울 때마다 주사위 하나하나에 피를 치러야 합니다. 첫 단계는 주사위당 2의 정신 피해, 두 번째는 3이 더, 세 번째는 4, 네 번째는 5가 듭니다. 주사위 8개짜리 화염구를 한 단계 키우면 16이 듭니다. 임시 생명력부터 줄어들고, 저항을 무시하며, 집중을 깨뜨리지 않습니다.&lt;br&gt;&lt;br&gt;시전할 때 대응 알림에서 몇 단계를 키울지 고르거나 건너뛰세요. 선택지마다 대응 창에서 항상 또는 안 함으로 설정할 수 있습니다.</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">상처 입은 정신</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">협박 숙련과 정신 피해 저항을 얻습니다.&lt;br&gt;&lt;br&gt;광기 주문이 항상 준비되어 있습니다. 정신 파편, 불협화음의 속삭임, 광기의 왕관으로 시작해 레벨이 오르면 더 늘어납니다.</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">부서진 집중</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">금이 간 정신은 광기가 아닌 주문을 붙들고 있기 힘들어합니다.</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">해방된 착란</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">보조 행동으로 1분 동안 착란에 들어갑니다. 긴 휴식마다 [1]회(숙련 보너스만큼) 사용할 수 있고, 그 뒤에는 2레벨 이상의 주문 슬롯을 소모해 사용할 수 있습니다.</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">착란 충족됨</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">착란: 횟수 사용</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">착란: 주문 슬롯 태우기</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">주문을 시전했거나 피해를 입었으므로 착란이 유지됩니다. 둘 다 없이 자신의 턴이 끝나면 착란이 종료됩니다.</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">피의 대가</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">부서진 정신의 광기를 태우기 위해 생명력으로 치렀습니다.</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">정신 파편</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">정신력으로 된 못을 크리처의 정신에 박아 넣습니다. 지능 내성 굴림에 실패하면 [1]를 입고, 당신의 다음 턴이 끝날 때까지 내성 굴림에서 1d4를 뺍니다.</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">이 크리처의 다음 내성 굴림이 1d4 페널티를 받습니다.</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">시냅스 충격</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">명중 굴림과 내성 굴림에서 1d6을 뺍니다. 매 턴이 끝날 때 지능 내성 굴림을 하며, 성공하면 벗어납니다.</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">시냅스 충격</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">반경 [1]에서 정신 에너지가 폭발합니다. 지능 내성 굴림에 실패한 크리처는 [2]를 입고 생각이 흐트러져, 최대 10턴 동안 명중 굴림과 내성 굴림에 1d6 페널티를 받습니다. 성공하면 피해를 절반만 입고 다른 효과는 없습니다.</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">권능의 말: 고통</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">크리처를 고통으로 채우는 말을 내뱉습니다. 대상은 [1]를 입으며, 생명력이 100 이하라면 자신의 턴이 끝날 때 건강 내성 굴림에 성공할 때까지 극심한 고통에 시달립니다.</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">거의 움직일 수 없고, 공격과 능력 판정, 그리고 건강을 제외한 모든 내성 굴림에 불리 보정을 받습니다. 매 턴이 끝날 때 건강 내성 굴림에 성공하면 끝납니다.</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">지성 붕괴</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">크리처의 정신을 산산조각 냅니다. 대상은 [1]를 입고, 지능 내성 굴림에 실패하면 지능과 매력이 무너져 주문을 시전할 수 없습니다. 자신의 턴이 끝날 때마다 내성 굴림을 다시 합니다.</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">주문을 시전할 수 없고 지능과 매력이 엉망이 되었습니다. 매 턴이 끝날 때 지능 내성 굴림에 성공하면 끝납니다.</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">기괴한 공포</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">반경 [1] 안에 있는 모두의 정신을 가장 깊은 공포로 채웁니다. 지혜 내성 굴림에 실패한 크리처는 [2]를 입고 겁에 질리며, 성공하면 피해를 절반만 입습니다.</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">사방이 적</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">크리처의 정신에 손을 뻗어 적과 아군의 구분을 뒤섞습니다. 지능 내성 굴림에 실패하면 자신의 동료와 당신을 포함해 주변의 모든 크리처를 적으로 여깁니다.&lt;br&gt;&lt;br&gt;피해를 입을 때마다 내성 굴림을 다시 하며, 성공하면 효과가 끝납니다.</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">들쭉날쭉한 광기의 왕관</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">착란으로 뒤바뀐 광기의 왕관입니다. 주문 슬롯에 더해 4의 정신 피해를 치릅니다. 착란 중에만 시전할 수 있습니다.&lt;br&gt;&lt;br&gt;지능이 4 이상인 모든 크리처에게 통하고, 집중하는 동안 계속됩니다. 왕관을 쓴 대상이 맞힌 크리처는 모두 [1]를 추가로 입습니다. 누구를 노릴지는 광기의 지목으로 고르세요.</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">광기의 지목</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">크리처 하나에 표식을 남깁니다. 당신의 다음 턴까지 들쭉날쭉한 광기의 왕관에 걸린 모두가 그 크리처를 먼저 노립니다.</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">피로 태우는 비전</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">피로 태우는 비전: 주사위 +1단계</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">피로 태우는 비전으로 이 주문의 피해 주사위가 최대 한 단계 커졌습니다.</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">피로 태우는 비전: 주사위 +2단계</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">피로 태우는 비전으로 이 주문의 피해 주사위가 최대 두 단계 커졌습니다.</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">피로 태우는 비전: 주사위 +3단계</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">피로 태우는 비전으로 이 주문의 피해 주사위가 최대 세 단계 커졌습니다.</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">피로 태우는 비전: 주사위 +4단계</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">피로 태우는 비전으로 이 주문의 피해 주사위가 최대 네 단계 커졌습니다.</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">피로 태우는 비전
+d4 → d6: 주사위당 생명력 2</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">이 주문이 피해로 굴리는 모든 d4가 d6이 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">피로 태우는 비전
+d4 → d8: 주사위당 생명력 5</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">이 주문이 피해로 굴리는 모든 d4가 d8이 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">피로 태우는 비전
+d4 → d10: 주사위당 생명력 9</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">이 주문이 피해로 굴리는 모든 d4가 d10이 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">피로 태우는 비전
+d4 → d12: 주사위당 생명력 14</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">이 주문이 피해로 굴리는 모든 d4가 d12가 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">피로 태우는 비전
+d6 → d8: 주사위당 생명력 2</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">이 주문이 피해로 굴리는 모든 d6이 d8이 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">피로 태우는 비전
+d6 → d10: 주사위당 생명력 5</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">이 주문이 피해로 굴리는 모든 d6이 d10이 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">피로 태우는 비전
+d6 → d12: 주사위당 생명력 9</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">이 주문이 피해로 굴리는 모든 d6이 d12가 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">피로 태우는 비전
+d8 → d10: 주사위당 생명력 2</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">이 주문이 피해로 굴리는 모든 d8이 d10이 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">피로 태우는 비전
+d8 → d12: 주사위당 생명력 5</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">이 주문이 피해로 굴리는 모든 d8이 d12가 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">피로 태우는 비전
+d10 → d12: 주사위당 생명력 2</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">이 주문이 피해로 굴리는 모든 d10이 d12가 됩니다. 주사위 종류가 둘 이상인 주문은 종류마다 한 번씩 묻습니다. 주사위 하나를 한 단계 올리면 생명력 2, 두 단계는 5, 세 단계는 9, 네 단계는 14가 들며, 주문이 발동한 뒤에 치릅니다. 임시 생명력부터 줄어듭니다.</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">사방이 적</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">적과 아군을 구분하지 못하고 모든 크리처를 적으로 여깁니다. 피해를 입을 때마다 지능 내성 굴림을 다시 합니다.</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">들쭉날쭉한 광기의 왕관</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">시전자가 지목한 상대를 공격합니다. 이 크리처가 맞힌 크리처는 모두 [1]를 추가로 입습니다. 매 턴이 끝날 때 지혜 내성 굴림을 합니다.</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">광기의 표식</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">들쭉날쭉한 광기의 왕관에 걸린 모두가 이 크리처를 먼저 노립니다.</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">정신 압박</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">정신 압박 사용함</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">자신의 다음 턴까지 정신 압박을 다시 사용할 수 없습니다.</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">정신 압박</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">이 주문에 대한 내성 굴림에 불리 보정을 받습니다.</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">고통의 공명</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">고통의 공명</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">부서진 정신의 고통을 나눠 받습니다.</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">깊어진 저장고</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">해방된 착란으로 얻은 [1]입니다(위저드 레벨의 세 배 + 지능 보정치).</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">최후의 파열 사용함</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">최후의 파열은 긴 휴식 후에 돌아옵니다.</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">최후의 파열</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">산산조각 나는 정신에 휘말렸습니다.</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">산산조각 난 공포</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">부서진 정신의 붕괴를 보고 겁에 질렸습니다. 최대한 멀리 달아납니다.</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">착란의 군주</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">당신의 광기가 밖으로 넘쳐흐릅니다. 들쭉날쭉한 광기의 왕관을 배웁니다. 4의 정신 피해를 치르고 착란 중에만 시전할 수 있는 광기의 왕관입니다. 지능이 4 이상인 모든 크리처에게 통하고, 집중하는 동안 계속되며, 왕관을 쓴 크리처의 모든 공격에 [1]를 더합니다.&lt;br&gt;&lt;br&gt;광기의 지목도 배웁니다. 보조 행동으로 왕관을 쓴 크리처가 누구를 노릴지 고릅니다.</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">정신의 채찍</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">이 크리처가 맞힌 크리처는 모두 [1]를 추가로 입습니다.</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">착란 중에 턴마다 한 번, 환혹술 주문이나 정신 피해를 입히고 내성 굴림을 요구하는 주문을 시전할 때, 4의 정신 피해를 입고 첫 번째 대상의 내성 굴림에 불리 보정을 줄 수 있습니다. 부서진 집중은 그 주문에 대한 집중을 건드리지 않습니다.&lt;br&gt;&lt;br&gt;시전할 때 묻습니다. 대응 창에서 항상 또는 안 함으로 설정하세요.</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">착란 중에 자신의 특성 때문에 입은 피해를 포함해 피해를 입으면, 대응을 사용해 [1] 안의 크리처 하나가 그 피해를 나눠 받게 할 수 있습니다. 당신을 다치게 한 크리처가 범위 안에 있으면 그 크리처가, 아니면 가장 가까운 적이 선택됩니다. 대상은 지능 내성 굴림을 하며, 실패하면 [2]와 당신이 입은 피해의 절반 중 더 큰 쪽을 입습니다.&lt;br&gt;&lt;br&gt;다른 대응과 똑같이 묻습니다. 대응 창에서 항상 또는 안 함으로 설정하세요.</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">산산조각 난 정신의 승천</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">깊어진 저장고: 착란이 대신 [1]을(를) 줍니다(위저드 레벨의 세 배 + 지능 보정치).&lt;br&gt;&lt;br&gt;흡수 과부하: 피로 태우는 비전으로 커진 주사위에서 12가 나오면 폭발해 d12를 하나 더 굴리고, 그때마다 지능 보정치만큼 생명력을 회복합니다.</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">착란 중에 쓰러지면 정신이 밖으로 산산조각 납니다. 사망 내성 굴림에 한 번 실패한 것으로 치고, [1] 안의 모든 적은 지혜 내성 굴림을 하며, 실패하면 겁에 질려 자신의 다음 턴이 끝날 때까지 당신에게서 달아납니다.&lt;br&gt;&lt;br&gt;긴 휴식마다 한 번입니다. 저절로 발동합니다. 쓰러진 캐릭터는 대응할 수 없기 때문입니다.</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">방금 피해를 입었습니다. [1] 안의 크리처 하나가 나눠 받게 합니다. 대상은 지능 내성 굴림을 하며, 실패하면 [2]와 당신이 입은 피해의 절반 중 더 큰 쪽을 입습니다.</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">방금 자신의 마법에 피를 치렀습니다. [1] 안의 크리처 하나가 나눠 받게 합니다. 대상은 지능 내성 굴림을 하며, 실패하면 [2]와 당신이 치른 피의 절반 중 더 큰 쪽을 입습니다.</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">4의 정신 피해를 입고 이 주문의 첫 번째 대상이 내성 굴림에 불리 보정을 받게 합니다. 부서진 집중은 이 주문에 대한 집중을 건드리지 않습니다.</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">주사위 1개</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">주사위 %d개</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">생명력 최대 %d</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">생명력 %d</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">피해 %d-%d%s (원래 %d-%d)</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">모두 맞히면 %s</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">피로 태우는 비전&lt;br&gt;d%d → d%d: %s, %s&lt;br&gt;%s</content>
+</contentList>

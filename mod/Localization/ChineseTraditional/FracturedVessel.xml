@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">破碎心智學派</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">你的心智裂開了，魔法從裂縫裡湧出來。破碎心智用自己的鮮血和理智換取純粹的力量，而且受傷的是誰，並不總由他們決定。</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">譫妄</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">失控譫妄的使用次數。長休後恢復。</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">失控譫妄</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">放任瘋狂湧入，持續1分鐘。你獲得[1]，血燃奧術開始生效，但對你發動的攻擊具有優勢，你的專注也會開始動搖。&lt;br&gt;&lt;br&gt;如果你失能，或者你的某個回合結束時既沒有施放法術也沒有受到傷害，就會提前結束。</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">失控譫妄（法術位）</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">譫妄次數用完了？消耗一個2環或更高的法術位，照樣進入。</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">結束譫妄</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">讓自己振作起來，結束失控譫妄。</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">失控譫妄</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">對你發動的攻擊具有優勢。血燃奧術已生效。&lt;br&gt;&lt;br&gt;你的每個回合結束時，如果正在專注於瘋狂法術以外的法術，就要進行一次體質豁免檢定（難度等級為10加法術環階），失敗則失去專注。&lt;br&gt;&lt;br&gt;如果你的某個回合結束時既沒有施放法術也沒有受到傷害，譫妄就會結束。</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">動盪儲備</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">來自失控譫妄的[1]（法師等級的兩倍加智力調整值）。譫妄結束時，剩下的會全部消失。</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">血燃奧術</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">在失控譫妄中施放傷害法術時，你可以提升它的骰子大小：d4變d6，再變d8、d10、d12。該法術的所有傷害骰會一起提升。&lt;br&gt;&lt;br&gt;每提升一級，每顆骰子都要付出鮮血：第一級每顆骰子2點心靈傷害，第二級再加3點，第三級4點，第四級5點。8顆骰子的火球術提升一級需要16點。它會先扣除臨時生命值，無視抗性，也不會打斷你的專注。&lt;br&gt;&lt;br&gt;施法時，在反應提示中選擇提升幾級，或者跳過。每個選項都可以在反應面板裡設為總是或永不。</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">傷痕心靈</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">你獲得威嚇熟練項和心靈傷害抗性。&lt;br&gt;&lt;br&gt;你的瘋狂法術始終處於已準備狀態：心靈之楔、不諧低語和瘋狂冠冕，升級後還會更多。</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">破碎專注</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">你破裂的心智很難維持不屬於瘋狂的法術。</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">失控譫妄</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">使用附贈動作進入譫妄，持續1分鐘。每次長休之間可以使用[1]次（等於你的熟練項加值），之後可以消耗一個2環或更高的法術位來使用。</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">譫妄已滿足</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">譫妄：消耗次數</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">譫妄：燃燒法術位</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">你施放了法術或受到了傷害，所以譫妄會持續。如果你的某個回合結束時兩者都沒有，譫妄就會結束。</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">血之代價</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">以生命值支付，用來助燃破碎心智的瘋狂。</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">心靈之楔</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">把一根心靈力量的尖刺打入一個生物的心智。智力豁免檢定失敗時受到[1]，並且在你的下個回合結束前，豁免檢定減去1d4。</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">這個生物接下來的豁免檢定受到1d4減值。</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">突觸靜電</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">攻擊擲骰和豁免檢定減去1d6。每回合結束時進行一次智力豁免檢定，成功即可擺脫。</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">突觸靜電</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">心靈能量在[1]半徑範圍內爆發。智力豁免檢定失敗的生物受到[2]，並且思緒混亂，攻擊擲骰和豁免檢定受到1d6減值，最多持續10回合。成功則只受到一半傷害，沒有其他效果。</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">律令痛苦</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">說出一個詞，讓一個生物被痛苦淹沒。它受到[1]，如果生命值不超過100點，還會一直受劇痛折磨，直到在自己的回合結束時通過體質豁免檢定。</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">幾乎無法移動，攻擊擲骰、屬性檢定以及除體質外的所有豁免檢定具有劣勢。每回合結束時通過體質豁免檢定即可結束。</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">弱智術</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">粉碎一個生物的心智。它受到[1]，如果智力豁免檢定失敗，智力和魅力會崩潰，並且無法施法。它在自己的每個回合結束時可以再次進行豁免檢定。</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">無法施法，智力和魅力盡毀。每回合結束時通過智力豁免檢定即可結束。</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">怪影殺手</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">讓[1]半徑範圍內所有生物的心智充滿最深的恐懼。感知豁免檢定失敗的生物受到[2]並陷入恐慌，成功則傷害減半。</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">四面皆敵</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">侵入一個生物的心智，攪亂它的敵我之分。如果智力豁免檢定失敗，它會把周圍的所有生物都當成敵人，包括它自己的盟友和你。&lt;br&gt;&lt;br&gt;每次受到傷害時，它可以再次進行豁免檢定，成功則結束效果。</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">鋸齒瘋狂冠冕</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">被你的譫妄改寫的瘋狂冠冕。除了法術位，還會讓你受到4點心靈傷害。只能在譫妄中施放。&lt;br&gt;&lt;br&gt;對任何智力為4或更高的生物有效，只要你保持專注就會持續，戴冠目標擊中的每個生物都會額外受到[1]。用指引瘋狂來選擇它攻擊誰。</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">指引瘋狂</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">標記一個生物。直到你的下個回合，受你的鋸齒瘋狂冠冕影響的生物會優先攻擊它。</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">血燃奧術</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">血燃奧術：骰子提升1級</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">血燃奧術把這個法術的傷害骰最多提升了一級。</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">血燃奧術：骰子提升2級</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">血燃奧術把這個法術的傷害骰最多提升了兩級。</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">血燃奧術：骰子提升3級</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">血燃奧術把這個法術的傷害骰最多提升了三級。</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">血燃奧術：骰子提升4級</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">血燃奧術把這個法術的傷害骰最多提升了四級。</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">血燃奧術
+d4變d6：每顆骰子2點生命值</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">這個法術擲出的每顆d4傷害骰都會變成d6。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">血燃奧術
+d4變d8：每顆骰子5點生命值</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">這個法術擲出的每顆d4傷害骰都會變成d8。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">血燃奧術
+d4變d10：每顆骰子9點生命值</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">這個法術擲出的每顆d4傷害骰都會變成d10。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">血燃奧術
+d4變d12：每顆骰子14點生命值</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">這個法術擲出的每顆d4傷害骰都會變成d12。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">血燃奧術
+d6變d8：每顆骰子2點生命值</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">這個法術擲出的每顆d6傷害骰都會變成d8。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">血燃奧術
+d6變d10：每顆骰子5點生命值</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">這個法術擲出的每顆d6傷害骰都會變成d10。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">血燃奧術
+d6變d12：每顆骰子9點生命值</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">這個法術擲出的每顆d6傷害骰都會變成d12。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">血燃奧術
+d8變d10：每顆骰子2點生命值</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">這個法術擲出的每顆d8傷害骰都會變成d10。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">血燃奧術
+d8變d12：每顆骰子5點生命值</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">這個法術擲出的每顆d8傷害骰都會變成d12。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">血燃奧術
+d10變d12：每顆骰子2點生命值</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">這個法術擲出的每顆d10傷害骰都會變成d12。如果法術有不只一種骰子，會分別詢問一次。每顆骰子提升一級需要2點生命值，兩級5點，三級9點，四級14點，法術生效後支付。先扣除臨時生命值。</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">四面皆敵</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">分不清敵我，把所有生物都當成敵人。每次受到傷害時，可以再次進行智力豁免檢定。</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">鋸齒瘋狂冠冕</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">施法者指向誰，就攻擊誰。它擊中的每個生物都會額外受到[1]。每回合結束時進行一次感知豁免檢定。</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">瘋狂標記</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">受鋸齒瘋狂冠冕影響的生物會優先攻擊這個生物。</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">心靈重壓</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">心靈重壓已使用</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">心靈重壓已用過，直到你的下個回合。</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">心靈重壓</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">對抗這個法術的豁免檢定具有劣勢。</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">痛苦共鳴</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">痛苦共鳴</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">分擔破碎心智的痛苦。</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">深層儲備</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">來自失控譫妄的[1]（法師等級的三倍加智力調整值）。</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">最終破碎已用盡</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">最終破碎在長休後恢復。</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">最終破碎</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">被捲入一個正在破碎的心智。</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">崩碎恐懼</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">被破碎心智的崩潰嚇得陷入恐慌。會盡可能跑遠。</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">譫妄君主</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">你的瘋狂向外蔓延。你學會鋸齒瘋狂冠冕，這是瘋狂冠冕的一個版本，只能在譫妄中施放，代價是4點心靈傷害。它對任何智力為4或更高的生物有效，只要你保持專注就會持續，並讓戴冠生物的每次命中額外造成[1]。&lt;br&gt;&lt;br&gt;你還學會指引瘋狂，用一個附贈動作選擇戴冠生物攻擊誰。</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">心靈鞭笞</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">這個生物擊中的每個生物都會額外受到[1]。</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">在譫妄中，每回合一次，當你施放惑控學派法術，或者施放造成心靈傷害且需要豁免檢定的法術時，你可以受到4點心靈傷害，讓它的第一個目標在豁免檢定中具有劣勢。破碎專注不會影響你對該法術的專注。&lt;br&gt;&lt;br&gt;施法時會詢問你。可以在反應面板裡設為總是或永不。</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">在譫妄中，當你受到傷害時（包括來自你自己特性的傷害），你可以使用反應讓[1]內的一個生物分擔。如果傷害你的生物在範圍內就選它，否則選最近的敵人。它進行一次智力豁免檢定，失敗則受到[2]或你所受傷害的一半，取較高者。&lt;br&gt;&lt;br&gt;它會像其他反應一樣詢問你。可以在反應面板裡設為總是或永不。</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">崩碎心智的升格</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">深層儲備：譫妄改為給予你[1]（法師等級的三倍加智力調整值）。&lt;br&gt;&lt;br&gt;虹吸超載：經血燃奧術提升的骰子擲出12時會爆發，再擲一顆d12，每次爆發你都會恢復等同於智力調整值的生命值。</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">當你在譫妄中倒下時，你的心智會向外崩碎。你算作一次死亡豁免檢定失敗，[1]內的每個敵人進行一次感知豁免檢定，失敗則陷入恐慌並逃離你，直到其下個回合結束。&lt;br&gt;&lt;br&gt;每次長休一次。它會自動發生：倒下的角色無法使用反應。</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">你剛受到傷害。讓[1]內的一個生物分擔：它進行一次智力豁免檢定，失敗則受到[2]或你所受傷害的一半，取較高者。</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">你剛為自己的魔法付出了鮮血。讓[1]內的一個生物分擔：它進行一次智力豁免檢定，失敗則受到[2]或你所付鮮血的一半，取較高者。</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">受到4點心靈傷害，讓這個法術的第一個目標在豁免檢定中具有劣勢。破碎專注不會影響你對它的專注。</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1顆骰子</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">%d顆骰子</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">最多%d點生命值</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d點生命值</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s點傷害（原為%d-%d）</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">全部命中時%s</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">血燃奧術&lt;br&gt;d%d變d%d：%s，%s&lt;br&gt;%s</content>
+</contentList>

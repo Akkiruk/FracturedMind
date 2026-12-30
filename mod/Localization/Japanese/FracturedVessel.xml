@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">砕けた心の学派</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">心にひびが入り、その隙間から魔法があふれ出す。「砕けた心」の使い手は、自らの血と正気を差し出して剥き出しの力を得る。傷つくのが誰になるかは、いつも選べるわけではない。</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">錯乱</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">「解き放たれた錯乱」の使用回数。大休憩で回復する。</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">解き放たれた錯乱</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">1分間、狂気を受け入れる。[1]を得て「血を糧とする秘術」が使えるようになるが、自身に対する攻撃は有利になり、精神集中も途切れやすくなる。&lt;br&gt;&lt;br&gt;無力状態になるか、呪文を唱えずダメージも受けないまま自分のターンが終わると、早めに終了する。</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">解き放たれた錯乱（呪文スロット）</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">錯乱の使用回数が切れた？レベル2以上の呪文スロットを燃やせば、それでも入れる。</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">錯乱を終える</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">自分を取り戻し、「解き放たれた錯乱」を終える。</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">解き放たれた錯乱</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">自身に対する攻撃は有利になる。「血を糧とする秘術」が有効。&lt;br&gt;&lt;br&gt;自分の各ターンの終了時に、狂気の呪文以外に精神集中していれば、耐久力セーヴィング・スロー（難易度は10＋呪文レベル）を行い、失敗すると精神集中が途切れる。&lt;br&gt;&lt;br&gt;呪文を唱えずダメージも受けないまま自分のターンが終わると、錯乱は終了する。</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">不安定な貯蔵</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">「解き放たれた錯乱」で得た[1]（ウィザード・レベルの2倍＋知力修正値）。残った分は、錯乱が終わると消える。</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">血を糧とする秘術</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">「解き放たれた錯乱」の間、ダメージを与える呪文を唱えるときにダイスを大きくできる。d4からd6、d8、d10、d12の順に上がり、その呪文のダメージ・ダイスはすべて一緒に大きくなる。&lt;br&gt;&lt;br&gt;大きくするたびに、ダイス1個ごとに血を支払う。1段階目はダイス1個につき2の精神ダメージ、2段階目はさらに3、3段階目は4、4段階目は5。ダイス8個の火球を1段階上げると16になる。一時的ヒット・ポイントから先に減り、抵抗は無視され、精神集中が途切れることはない。&lt;br&gt;&lt;br&gt;呪文を唱えるときに、リアクションの確認画面で何段階上げるかを選ぶか、見送る。それぞれの選択肢は、リアクション画面で「常に使う」か「使わない」に設定できる。</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">傷痕の残る精神</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">威圧の習熟と、精神ダメージに対する抵抗を得る。&lt;br&gt;&lt;br&gt;狂気の呪文が常に準備された状態になる。最初は「精神裂片」「耳障りな囁き」「クラウン・オブ・マッドネス」で、レベルが上がると増えていく。</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">砕けた集中</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">ひび割れた心は、狂気ではない呪文を保つのに苦労する。</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">解き放たれた錯乱</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">ボーナス・アクションで1分間の錯乱に入る。大休憩ごとに[1]回（習熟ボーナスと同じ回数）使え、その後はレベル2以上の呪文スロットを消費すれば使える。</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">満たされた錯乱</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">錯乱：回数を使う</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">錯乱：呪文スロットを燃やす</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">呪文を唱えたかダメージを受けたので、錯乱は続く。どちらもないまま自分のターンが終わると、錯乱は終了する。</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">血の代償</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">「砕けた心」の狂気を燃やすために、ヒット・ポイントで支払った。</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">精神裂片</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">精神の力でできた杭をクリーチャーの心に打ち込む。知力セーヴに失敗すると[1]を受け、あなたの次のターンの終了時まで、セーヴィング・スローから1d4を引く。</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">このクリーチャーの次のセーヴィング・スローは、1d4のペナルティを受ける。</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">神経系撹乱</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">攻撃ロールとセーヴィング・スローから1d6を引く。各ターンの終了時に知力セーヴを行い、成功すれば振り払える。</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">神経系撹乱</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">半径[1]の範囲で精神エネルギーが炸裂する。知力セーヴに失敗したクリーチャーは[2]を受けて思考が混乱し、最大10ターンの間、攻撃とセーヴに1d6のペナルティを受ける。成功すればダメージは半分になり、ほかの効果はない。</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">力の言葉：苦痛</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">クリーチャーを痛みで満たす言葉を発する。目標は[1]を受ける。ヒット・ポイントが100以下なら激痛に苛まれ、自分のターンの終了時に耐久力セーヴに成功するまで続く。</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">ほとんど動けず、攻撃、能力値判定、耐久力以外のすべてのセーヴィング・スローに不利を受ける。各ターンの終了時に耐久力セーヴに成功すれば終わる。</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">知性崩壊</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">クリーチャーの心を打ち砕く。目標は[1]を受け、知力セーヴに失敗すると知力と魅力が崩れ落ちて、呪文を唱えられなくなる。自分の各ターンの終了時にセーヴをやり直せる。</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">呪文を唱えられず、知力と魅力が崩れ落ちている。各ターンの終了時に知力セーヴに成功すれば終わる。</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">恐怖の幻影</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">半径[1]にいる全員の心を、最も深い恐怖で満たす。判断力セーヴに失敗したクリーチャーは[2]を受けて恐怖状態になり、成功すればダメージは半分になる。</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">四面楚歌</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">クリーチャーの心に入り込み、敵味方の感覚をかき乱す。知力セーヴに失敗すると、自分の味方やあなたも含めて、周囲のすべてのクリーチャーを敵とみなす。&lt;br&gt;&lt;br&gt;ダメージを受けるたびにセーヴをやり直し、成功すれば効果は終わる。</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">いびつなクラウン・オブ・マッドネス</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">錯乱によって書き換えられた「クラウン・オブ・マッドネス」。呪文スロットに加えて、4の精神ダメージを受ける。錯乱の間しか唱えられない。&lt;br&gt;&lt;br&gt;知力4以上のあらゆるクリーチャーに効き、精神集中している限り続く。冠をかぶった目標が攻撃を当てたクリーチャーは、追加で[1]を受ける。誰を狙わせるかは「狂気の矛先」で選ぶ。</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">狂気の矛先</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">クリーチャー1体に印をつける。あなたの次のターンまで、「いびつなクラウン・オブ・マッドネス」を受けている者はそのクリーチャーを優先して狙う。</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">血を糧とする秘術</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">血を糧とする秘術：ダイス+1段階</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">血を糧とする秘術により、この呪文のダメージ・ダイスが最大1段階大きくなった。</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">血を糧とする秘術：ダイス+2段階</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">血を糧とする秘術により、この呪文のダメージ・ダイスが最大2段階大きくなった。</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">血を糧とする秘術：ダイス+3段階</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">血を糧とする秘術により、この呪文のダメージ・ダイスが最大3段階大きくなった。</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">血を糧とする秘術：ダイス+4段階</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">血を糧とする秘術により、この呪文のダメージ・ダイスが最大4段階大きくなった。</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">血を糧とする秘術
+d4→d6：ダイス1個につきHP2</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">この呪文がダメージで振るd4は、すべてd6になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">血を糧とする秘術
+d4→d8：ダイス1個につきHP5</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">この呪文がダメージで振るd4は、すべてd8になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">血を糧とする秘術
+d4→d10：ダイス1個につきHP9</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">この呪文がダメージで振るd4は、すべてd10になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">血を糧とする秘術
+d4→d12：ダイス1個につきHP14</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">この呪文がダメージで振るd4は、すべてd12になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">血を糧とする秘術
+d6→d8：ダイス1個につきHP2</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">この呪文がダメージで振るd6は、すべてd8になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">血を糧とする秘術
+d6→d10：ダイス1個につきHP5</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">この呪文がダメージで振るd6は、すべてd10になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">血を糧とする秘術
+d6→d12：ダイス1個につきHP9</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">この呪文がダメージで振るd6は、すべてd12になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">血を糧とする秘術
+d8→d10：ダイス1個につきHP2</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">この呪文がダメージで振るd8は、すべてd10になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">血を糧とする秘術
+d8→d12：ダイス1個につきHP5</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">この呪文がダメージで振るd8は、すべてd12になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">血を糧とする秘術
+d10→d12：ダイス1個につきHP2</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">この呪文がダメージで振るd10は、すべてd12になる。複数の種類のダイスを使う呪文では、種類ごとに確認される。ダイス1個のコストは1段階でHP2、2段階で5、3段階で9、4段階で14。呪文が発動した後に支払う。一時的ヒット・ポイントから先に減る。</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">四面楚歌</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">敵味方の区別がつかず、すべてのクリーチャーを敵とみなす。ダメージを受けるたびに知力セーヴをやり直す。</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">いびつなクラウン・オブ・マッドネス</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">術者が示した相手を攻撃する。攻撃を当てたクリーチャーに追加で[1]を与える。各ターンの終了時に判断力セーヴを行う。</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">狂気の標的</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">「いびつなクラウン・オブ・マッドネス」を受けている者は、このクリーチャーを優先して狙う。</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">精神の重圧</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">精神の重圧：使用済み</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">「精神の重圧」は、次の自身のターンまで使えない。</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">精神の重圧</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">この呪文に対するセーヴィング・スローに不利を受ける。</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">苦痛の共鳴</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">苦痛の共鳴</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">「砕けた心」の痛みを分かち合う。</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">深まった貯蔵</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">「解き放たれた錯乱」で得た[1]（ウィザード・レベルの3倍＋知力修正値）。</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">最後の崩壊：使用済み</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">「最後の崩壊」は大休憩の後に再び使える。</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">最後の崩壊</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">砕け散る心に巻き込まれた。</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">砕け散る恐怖</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">「砕けた心」の崩壊を見て恐怖状態になっている。できるだけ遠くへ逃げる。</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">錯乱の支配者</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">あなたの狂気が外へあふれ出す。「いびつなクラウン・オブ・マッドネス」を習得する。これは錯乱の間だけ、4の精神ダメージと引き換えに唱えられる「クラウン・オブ・マッドネス」である。知力4以上のあらゆるクリーチャーに効き、精神集中している限り続き、冠をかぶったクリーチャーの攻撃が当たるたびに追加で[1]を与える。&lt;br&gt;&lt;br&gt;さらに「狂気の矛先」も習得する。ボーナス・アクションで、冠をかぶったクリーチャーが誰を狙うかを選べる。</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">精神の鞭</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">このクリーチャーが攻撃を当てた相手は、追加で[1]を受ける。</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">錯乱の間、1ターンに1回、心術系統の呪文か、精神ダメージを与えてセーヴィング・スローを要求する呪文を唱えるとき、4の精神ダメージを受けることで、最初の目標のセーヴに不利を与えられる。その呪文への精神集中は「砕けた集中」の影響を受けない。&lt;br&gt;&lt;br&gt;呪文を唱えるときに確認される。リアクション画面で「常に使う」か「使わない」に設定できる。</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">錯乱の間、自分の特徴によるものも含めてダメージを受けたとき、リアクションを使って[1]以内のクリーチャー1体にそれを分け与えられる。傷つけてきたクリーチャーが範囲内にいればそれが、いなければ一番近い敵が選ばれる。目標は知力セーヴを行い、失敗すると、[2]か、あなたが受けたダメージの半分の、どちらか大きいほうを受ける。&lt;br&gt;&lt;br&gt;ほかのリアクションと同じように確認される。リアクション画面で「常に使う」か「使わない」に設定できる。</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">砕け散った心の神化</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">深まった貯蔵：錯乱で得られるものが[1]になる（ウィザード・レベルの3倍＋知力修正値）。&lt;br&gt;&lt;br&gt;吸収オーバードライブ：「血を糧とする秘術」で大きくしたダイスで12が出ると、爆発してもう1個d12を振り、そのたびに知力修正値と同じだけヒット・ポイントを回復する。</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">錯乱の間に倒れると、心が外へ砕け散る。死亡セーヴィング・スローに1回失敗したことになり、[1]以内のすべての敵は判断力セーヴを行い、失敗すると恐怖状態になって、次の自身のターンの終了時まであなたから逃げる。&lt;br&gt;&lt;br&gt;大休憩ごとに1回。自動的に発動する。倒れたキャラクターはリアクションに答えられないため。</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">ダメージを受けた。[1]以内のクリーチャー1体に分け与える。目標は知力セーヴを行い、失敗すると、[2]か、あなたが受けたダメージの半分の、どちらか大きいほうを受ける。</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">自分の魔法のために血を支払った。[1]以内のクリーチャー1体に分け与える。目標は知力セーヴを行い、失敗すると、[2]か、あなたが支払った血の半分の、どちらか大きいほうを受ける。</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">4の精神ダメージを受けて、この呪文の最初の目標のセーヴィング・スローに不利を与える。この呪文への精神集中は「砕けた集中」の影響を受けない。</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">ダイス1個</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">ダイス%d個</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">最大HP%d</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">HP%d</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%sダメージ（元は%d-%d）</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">すべて命中で%s</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">血を糧とする秘術&lt;br&gt;d%d→d%d：%s、%s&lt;br&gt;%s</content>
+</contentList>

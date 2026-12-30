@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">Szkoła Pękniętego Umysłu</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">Twój umysł jest pęknięty, a przez szczeliny wlewa się magia. Pęknięte Umysły oddają własną krew i zdrowe zmysły za surową moc i nie zawsze wybierają, kto na tym ucierpi.</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">Delirium</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">Użycia Nieokiełznanego Delirium. Wracają po długim odpoczynku.</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">Nieokiełznane Delirium</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">Wpuść szaleństwo na 1 minutę. Otrzymujesz [1] i działa Magia karmiona krwią, ale ataki przeciwko tobie mają ułatwienie, a twoja koncentracja zaczyna się wymykać.&lt;br&gt;&lt;br&gt;Kończy się wcześniej, jeśli otrzymasz stan obezwładnienia albo jeśli w swojej turze nie rzucisz czaru ani nie otrzymasz obrażeń.</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">Nieokiełznane Delirium (komórka czaru)</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">Skończyły się użycia Delirium? Spal komórkę czaru 2. lub wyższego poziomu, żeby i tak w nie wejść.</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">Zakończ Delirium</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">Weź się w garść i zakończ Nieokiełznane Delirium.</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">Nieokiełznane Delirium</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">Ataki przeciwko tobie mają ułatwienie. Magia karmiona krwią jest aktywna.&lt;br&gt;&lt;br&gt;Na koniec każdej swojej tury, jeśli koncentrujesz się na czarze, który nie jest czarem Szaleństwa, wykonaj rzut obronny na Kondycję (ST 10 + poziom czaru) albo stracisz koncentrację.&lt;br&gt;&lt;br&gt;Kończy się, jeśli w swojej turze nie rzucisz czaru ani nie otrzymasz obrażeń.</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">Niestabilny rezerwuar</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">[1] z Nieokiełznanego Delirium (podwojony poziom maga plus modyfikator z Inteligencji). To, co zostanie, znika, gdy Delirium się skończy.</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">Magia karmiona krwią</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">Podczas Nieokiełznanego Delirium możesz przy rzucaniu zwiększyć rozmiar kości czaru zadającego obrażenia: z d4 na d6, d8, d10 i d12. Wszystkie kości obrażeń czaru rosną razem.&lt;br&gt;&lt;br&gt;Każdy rozmiar kosztuje krew za każdą kość: 2 obrażenia psychiczne za kość za pierwszy rozmiar, kolejne 3 za drugi, 4 za trzeci i 5 za czwarty. Jeden rozmiar przy kuli ognia z 8 kośćmi kosztuje 16. Najpierw schodzi z tymczasowych punktów wytrzymałości, ignoruje odporność i nie może przerwać twojej koncentracji.&lt;br&gt;&lt;br&gt;Przy rzucaniu wybierz liczbę rozmiarów w oknie reakcji albo je pomiń. Każdy wybór można ustawić w panelu reakcji na zawsze albo nigdy.</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">Psychika w bliznach</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">Zyskujesz biegłość w Zastraszaniu i odporność na obrażenia psychiczne.&lt;br&gt;&lt;br&gt;Twoje czary Szaleństwa są zawsze przygotowane: Myślowy odłamek, Fałszywe podszepty i Korona szaleństwa, a z kolejnymi poziomami następne.</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">Pęknięta koncentracja</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">Twój pęknięty umysł z trudem utrzymuje czar, który nie jest szaleństwem.</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">Nieokiełznane Delirium</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">W ramach akcji dodatkowej wejdź w Delirium na 1 minutę. Liczba użyć na długi odpoczynek: [1] (twoja premia z biegłości), a potem kosztem komórki czaru 2. lub wyższego poziomu.</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">Nakarmione Delirium</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">Delirium: zużyj ładunek</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">Delirium: spal komórkę czaru</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">Był czar albo były obrażenia, więc twoje Delirium trwa. Jeśli któraś z twoich tur minie bez jednego i drugiego, Delirium się skończy.</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">Cena krwi</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">Zapłacone punktami wytrzymałości, żeby podsycić szaleństwo Pękniętego Umysłu.</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">Myślowy odłamek</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">Wbij kolec psychicznej mocy w umysł istoty. Przy nieudanym rzucie obronnym na Inteligencję otrzymuje [1] i odejmuje 1d4 od swoich rzutów obronnych do końca twojej następnej tury.</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">Następne rzuty obronne tej istoty mają karę 1d4.</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">Szum synaptyczny</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">Odejmuje 1d6 od testów ataku i rzutów obronnych. Na koniec każdej tury wykonuje rzut obronny na Inteligencję, żeby się tego pozbyć.</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">Szum synaptyczny</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">Psychiczna energia wybucha w promieniu [1]. Istoty, którym nie powiedzie się rzut obronny na Inteligencję, otrzymują [2] i mąci im się w głowach, przez co mają karę 1d6 do ataków i rzutów obronnych przez maksymalnie 10 tur. Przy udanym rzucie otrzymują połowę obrażeń i nic więcej.</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">Słowo mocy: ból</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">Wypowiedz słowo, które zalewa istotę bólem. Otrzymuje [1], a jeśli ma 100 lub mniej punktów wytrzymałości, zwija się z bólu, dopóki na koniec którejś ze swoich tur nie powiedzie się jej rzut obronny na Kondycję.</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">Ledwo może się ruszać i ma utrudnienie w atakach, testach cech i wszystkich rzutach obronnych oprócz Kondycji. Udany rzut obronny na Kondycję na koniec tury kończy ten efekt.</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">Otępienie</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">Roztrzaskaj umysł istoty. Otrzymuje [1], a przy nieudanym rzucie obronnym na Inteligencję jej Inteligencja i Charyzma się załamują i nie może rzucać czarów. Powtarza rzut na koniec każdej swojej tury.</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">Nie może rzucać czarów, a Inteligencja i Charyzma są w ruinie. Udany rzut obronny na Inteligencję na koniec tury kończy ten efekt.</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">Upiorny koszmar</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">Wypełnij umysły wszystkich w promieniu [1] ich najgłębszymi lękami. Istoty, którym nie powiedzie się rzut obronny na Mądrość, otrzymują [2] i są przerażone, a przy udanym rzucie otrzymują połowę obrażeń.</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">Wrogowie wszędzie</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">Sięgnij do umysłu istoty i pomieszaj jej poczucie, kto przyjaciel, a kto wróg. Przy nieudanym rzucie obronnym na Inteligencję traktuje każdą istotę wokół jak wroga, w tym własnych sojuszników i ciebie.&lt;br&gt;&lt;br&gt;Za każdym razem, gdy otrzymuje obrażenia, może powtórzyć rzut, a udany kończy efekt.</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">Wyszczerbiona korona szaleństwa</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">Korona szaleństwa przejęta przez twoje Delirium. Kosztuje cię 4 obrażenia psychiczne oprócz komórki czaru. Można ją rzucić tylko w Delirium.&lt;br&gt;&lt;br&gt;Działa na każdą istotę z Inteligencją 4 lub wyższą, trwa, dopóki utrzymujesz koncentrację, a każda istota trafiona przez ukoronowany cel otrzymuje dodatkowo [1]. Użyj Skierowania szaleństwa, żeby wybrać, na kogo ruszy.</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">Skierowanie szaleństwa</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">Oznacz istotę. Każdy, kto nosi twoją Wyszczerbioną koronę szaleństwa, do twojej następnej tury ruszy najpierw na nią.</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">Magia karmiona krwią</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">Magia karmiona krwią: +1 rozmiar kości</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">Magia karmiona krwią zwiększyła kości obrażeń tego czaru o maksymalnie jeden rozmiar.</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">Magia karmiona krwią: +2 rozmiary kości</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">Magia karmiona krwią zwiększyła kości obrażeń tego czaru o maksymalnie dwa rozmiary.</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">Magia karmiona krwią: +3 rozmiary kości</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">Magia karmiona krwią zwiększyła kości obrażeń tego czaru o maksymalnie trzy rozmiary.</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">Magia karmiona krwią: +4 rozmiary kości</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">Magia karmiona krwią zwiększyła kości obrażeń tego czaru o maksymalnie cztery rozmiary.</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">Magia karmiona krwią
+z d4 na d6: 2 PW za kość</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">Każda d4 rzucana przez ten czar na obrażenia staje się d6. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">Magia karmiona krwią
+z d4 na d8: 5 PW za kość</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">Każda d4 rzucana przez ten czar na obrażenia staje się d8. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">Magia karmiona krwią
+z d4 na d10: 9 PW za kość</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">Każda d4 rzucana przez ten czar na obrażenia staje się d10. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">Magia karmiona krwią
+z d4 na d12: 14 PW za kość</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">Każda d4 rzucana przez ten czar na obrażenia staje się d12. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">Magia karmiona krwią
+z d6 na d8: 2 PW za kość</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">Każda d6 rzucana przez ten czar na obrażenia staje się d8. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">Magia karmiona krwią
+z d6 na d10: 5 PW za kość</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">Każda d6 rzucana przez ten czar na obrażenia staje się d10. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">Magia karmiona krwią
+z d6 na d12: 9 PW za kość</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">Każda d6 rzucana przez ten czar na obrażenia staje się d12. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">Magia karmiona krwią
+z d8 na d10: 2 PW za kość</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">Każda d8 rzucana przez ten czar na obrażenia staje się d10. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">Magia karmiona krwią
+z d8 na d12: 5 PW za kość</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">Każda d8 rzucana przez ten czar na obrażenia staje się d12. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">Magia karmiona krwią
+z d10 na d12: 2 PW za kość</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">Każda d10 rzucana przez ten czar na obrażenia staje się d12. Czary z kośćmi więcej niż jednego rozmiaru pytają o każdy z osobna. Kość kosztuje 2 PW za jeden rozmiar w górę, 5 za dwa, 9 za trzy i 14 za cztery, płatne, gdy czar zadziała. Tymczasowe punkty wytrzymałości schodzą jako pierwsze.</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">Wrogowie wszędzie</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">Nie odróżnia przyjaciół od wrogów i traktuje każdą istotę jak wroga. Powtarza rzut obronny na Inteligencję za każdym razem, gdy otrzymuje obrażenia.</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">Wyszczerbiona korona szaleństwa</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">Atakuje tego, kogo wskaże rzucający. Każda trafiona istota otrzymuje dodatkowo [1]. Na koniec każdej tury wykonuje rzut obronny na Mądrość.</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">Znamię szaleństwa</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">Każdy, kto nosi Wyszczerbioną koronę szaleństwa, ruszy najpierw na tę istotę.</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">Psychiczny nacisk</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">Psychiczny nacisk zużyty</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">Psychiczny nacisk jest zużyty do twojej następnej tury.</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">Psychiczny nacisk</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">Ma utrudnienie w rzucie obronnym przeciwko temu czarowi.</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">Współdzielona agonia</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">Współdzielona agonia</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">Dzieli ból Pękniętego Umysłu.</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">Pogłębiony rezerwuar</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">[1] z Nieokiełznanego Delirium (potrojony poziom maga plus modyfikator z Inteligencji).</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">Ostateczne pęknięcie zużyte</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">Ostateczne pęknięcie wraca po długim odpoczynku.</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">Ostateczne pęknięcie</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">W zasięgu umysłu, który się rozpada.</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">Groza roztrzaskanego umysłu</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">Przerażenie po rozpadzie Pękniętego Umysłu. Ucieka tak daleko, jak tylko może.</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">Władza nad Delirium</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">Twoje szaleństwo wylewa się na zewnątrz. Poznajesz Wyszczerbioną koronę szaleństwa, odmianę Korony szaleństwa, którą można rzucić tylko w Delirium, za 4 obrażenia psychiczne. Działa na każdą istotę z Inteligencją 4 lub wyższą, trwa, dopóki utrzymujesz koncentrację, i dodaje [1] do każdego trafienia ukoronowanej istoty.&lt;br&gt;&lt;br&gt;Poznajesz też Skierowanie szaleństwa, akcję dodatkową, która wybiera, na kogo ruszy ukoronowana istota.</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">Psychiczny bicz</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">Każda istota trafiona przez tę istotę otrzymuje dodatkowo [1].</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">W Delirium, raz na turę, gdy rzucasz czar ze szkoły uroków albo czar, który zadaje obrażenia psychiczne i wymaga rzutu obronnego, możesz przyjąć 4 obrażenia psychiczne, żeby jego pierwszy cel miał utrudnienie w tym rzucie. Pęknięta koncentracja nie rusza twojej koncentracji na tym czarze.&lt;br&gt;&lt;br&gt;Pytanie pojawia się przy rzucaniu. W panelu reakcji można je ustawić na zawsze albo nigdy.</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">W Delirium, gdy otrzymujesz obrażenia, także od własnych zdolności, możesz użyć reakcji, żeby podzielić się nimi z istotą w promieniu [1]. Wybierana jest istota, która cię zraniła, jeśli jest w zasięgu, a jeśli nie, najbliższy wróg. Wykonuje rzut obronny na Inteligencję i przy niepowodzeniu otrzymuje [2] albo połowę obrażeń, które otrzymujesz, zależnie od tego, co jest większe.&lt;br&gt;&lt;br&gt;Pytanie pojawia się jak przy każdej innej reakcji. W panelu reakcji można je ustawić na zawsze albo nigdy.</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">Apoteoza roztrzaskanego umysłu</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">Pogłębiony rezerwuar: Delirium daje ci zamiast tego [1] (potrojony poziom maga plus modyfikator z Inteligencji).&lt;br&gt;&lt;br&gt;Wysysające przeciążenie: 12 na kości ulepszonej przez Magię karmioną krwią wybucha w kolejną d12, a za każdą taką kość odzyskujesz punkty wytrzymałości równe twojemu modyfikatorowi z Inteligencji.</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">Gdy padasz podczas Delirium, twój umysł rozpryskuje się na zewnątrz. Otrzymujesz jedno niepowodzenie w rzutach obronnych przeciwko śmierci, a każdy wróg w promieniu [1] wykonuje rzut obronny na Mądrość albo jest przerażony i ucieka przed tobą do końca swojej następnej tury.&lt;br&gt;&lt;br&gt;Raz na długi odpoczynek. Dzieje się samo: powalona postać nie może odpowiedzieć na reakcję.</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">Właśnie otrzymujesz obrażenia. Podziel się nimi z istotą w promieniu [1]: wykonuje rzut obronny na Inteligencję i przy niepowodzeniu otrzymuje [2] albo połowę twoich obrażeń, zależnie od tego, co jest większe.</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">Właśnie płacisz krwią za własną magię. Podziel się tym z istotą w promieniu [1]: wykonuje rzut obronny na Inteligencję i przy niepowodzeniu otrzymuje [2] albo połowę zapłaconej krwi, zależnie od tego, co jest większe.</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">Przyjmij 4 obrażenia psychiczne, żeby pierwszy cel tego czaru miał utrudnienie w rzucie obronnym. Pęknięta koncentracja nie rusza twojej koncentracji na nim.</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1 kość</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">Kości: %d</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">do %d PW</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d PW</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s obr. (było %d-%d)</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">%s, jeśli trafią wszystkie</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">Magia karmiona krwią&lt;br&gt;z d%d na d%d: %s, %s&lt;br&gt;%s</content>
+</contentList>

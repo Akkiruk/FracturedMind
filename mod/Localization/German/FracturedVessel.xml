@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">Schule des Zersplitterten Geistes</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">Dein Geist hat Risse, und durch die Risse strömt Magie. Wer einen Zersplitterten Geist hat, tauscht das eigene Blut und den eigenen Verstand gegen rohe Macht und sucht sich nicht immer aus, wen es trifft.</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">Delirium</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">Anwendungen von Entfesseltes Delirium. Kommen bei einer langen Rast zurück.</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">Entfesseltes Delirium</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">Lass den Wahnsinn für 1 Minute herein. Du erhältst [1] und Blutgespeiste Arkana funktioniert, aber Angriffe gegen dich sind im Vorteil und deine Konzentration gerät ins Wanken.&lt;br&gt;&lt;br&gt;Endet vorzeitig, wenn du kampfunfähig bist oder wenn einer deiner Züge endet, ohne dass du einen Zauber gewirkt oder Schaden erlitten hast.</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">Entfesseltes Delirium (Zauberplatz)</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">Keine Anwendungen von Delirium mehr? Verbrenn einen Zauberplatz des 2. Grades oder höher, um trotzdem hineinzugehen.</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">Delirium beenden</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">Reiß dich wieder zusammen und beende Entfesseltes Delirium.</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">Entfesseltes Delirium</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">Angriffe gegen dich sind im Vorteil. Blutgespeiste Arkana ist aktiv.&lt;br&gt;&lt;br&gt;Wenn du dich auf einen Zauber konzentrierst, der kein Wahnsinnszauber ist, musst du am Ende jedes deiner Züge einen Konstitutionsrettungswurf schaffen (SG 10 + Grad des Zaubers), sonst verlierst du die Konzentration.&lt;br&gt;&lt;br&gt;Endet, wenn einer deiner Züge endet, ohne dass du einen Zauber gewirkt oder Schaden erlitten hast.</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">Instabiles Reservoir</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">[1] durch Entfesseltes Delirium (das Doppelte deiner Magierstufe plus dein Intelligenzmodifikator). Was übrig ist, verschwindet, wenn das Delirium endet.</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">Blutgespeiste Arkana</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">Während Entfesseltes Delirium aktiv ist, kannst du beim Wirken eines Schadenszaubers seine Würfel vergrößern: d4 zu d6 zu d8 zu d10 zu d12. Alle Schadenswürfel des Zaubers steigen gemeinsam.&lt;br&gt;&lt;br&gt;Jede Größe kostet Blut für jeden Würfel: 2 psychischer Schaden pro Würfel für die erste Größe, 3 weitere für die zweite, 4 für die dritte und 5 für die vierte. Eine Größe bei einem Feuerball mit 8 Würfeln kostet 16. Das geht zuerst von temporären Trefferpunkten ab, ignoriert Resistenz und kann deine Konzentration nicht brechen.&lt;br&gt;&lt;br&gt;Beim Wirken wählst du in der Reaktionsabfrage, um wie viele Größen es hochgeht, oder du lässt es. Jede Auswahl kannst du im Reaktionsfenster auf immer oder nie stellen.</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">Vernarbte Psyche</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">Du erhältst Übung in Einschüchtern und Resistenz gegen psychischen Schaden.&lt;br&gt;&lt;br&gt;Deine Wahnsinnszauber sind immer vorbereitet: Gedankensplitter, Dissonantes Flüstern und Krone des Wahnsinns, später mit jeder Stufe mehr.</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">Zersplitterter Fokus</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">Dein rissiger Geist sträubt sich gegen jeden Zauber, der kein Wahnsinn ist.</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">Entfesseltes Delirium</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">Verfalle als Bonusaktion für 1 Minute ins Delirium. Das geht [1]-mal pro langer Rast (dein Übungsbonus) und danach, indem du einen Zauberplatz des 2. Grades oder höher ausgibst.</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">Delirium gefüttert</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">Delirium: Aufladung einsetzen</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">Delirium: Zauberplatz verbrennen</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">Du hast einen Zauber gewirkt oder Schaden erlitten, also hält dein Delirium an. Endet einer deiner Züge ohne eins davon, endet das Delirium.</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">Blutpreis</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">Mit Trefferpunkten bezahlt, um den Wahnsinn des Zersplitterten Geistes zu speisen.</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">Gedankensplitter</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">Treib einen Splitter psychischer Kraft in den Geist einer Kreatur. Bei einem misslungenen Intelligenzrettungswurf erleidet sie [1] und zieht bis zum Ende deines nächsten Zuges 1d4 von ihren Rettungswürfen ab.</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">Die nächsten Rettungswürfe dieser Kreatur haben einen Malus von 1d4.</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">Synaptisches Rauschen</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">Zieht 1d6 von Angriffswürfen und Rettungswürfen ab. Kann das am Ende jedes Zuges mit einem Intelligenzrettungswurf abschütteln.</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">Synaptisches Rauschen</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">Psychische Energie entlädt sich in einem Radius von [1]. Kreaturen, denen ein Intelligenzrettungswurf misslingt, erleiden [2] und können nicht mehr klar denken: bis zu 10 Züge lang ein Malus von 1d6 auf Angriffe und Rettungswürfe. Bei einem Erfolg erleiden sie den halben Schaden und sonst nichts.</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">Wort der Macht: Schmerz</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">Sprich ein Wort, das eine Kreatur mit Schmerz überflutet. Sie erleidet [1], und wenn sie 100 oder weniger Trefferpunkte hat, wird sie von Schmerzen gequält, bis ihr am Ende eines ihrer Züge ein Konstitutionsrettungswurf gelingt.</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">Kann sich kaum bewegen und ist bei Angriffen, Attributswürfen und allen Rettungswürfen außer Konstitution im Nachteil. Ein Konstitutionsrettungswurf am Ende jedes Zuges beendet es.</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">Schwachsinn</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">Zerschmettere den Geist einer Kreatur. Sie erleidet [1], und bei einem misslungenen Intelligenzrettungswurf brechen Intelligenz und Charisma ein und sie kann keine Zauber wirken. Sie wiederholt den Rettungswurf am Ende jedes ihrer Züge.</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">Kann keine Zauber wirken, Intelligenz und Charisma sind ruiniert. Ein Intelligenzrettungswurf am Ende jedes Zuges beendet es.</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">Unheimliches Schicksal</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">Füll den Geist aller in einem Radius von [1] mit ihren tiefsten Ängsten. Kreaturen, denen ein Weisheitsrettungswurf misslingt, erleiden [2] und sind verängstigt, bei einem Erfolg erleiden sie den halben Schaden.</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">Feinde überall</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">Greif in den Geist einer Kreatur und bring ihr Gespür für Freund und Feind durcheinander. Bei einem misslungenen Intelligenzrettungswurf hält sie jede Kreatur in ihrer Nähe für einen Feind, auch ihre Verbündeten und dich.&lt;br&gt;&lt;br&gt;Immer wenn sie Schaden erleidet, kann sie den Rettungswurf wiederholen und beendet den Effekt bei einem Erfolg.</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">Gezackte Krone des Wahnsinns</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">Krone des Wahnsinns, verzerrt durch dein Delirium. Kostet dich zusätzlich zum Zauberplatz 4 psychischen Schaden. Kann nur im Delirium gewirkt werden.&lt;br&gt;&lt;br&gt;Wirkt bei jeder Kreatur mit Intelligenz 4 oder höher und hält an, solange du dich konzentrierst. Jede Kreatur, die das gekrönte Ziel trifft, erleidet zusätzlich [1]. Mit Wahnsinn lenken bestimmst du, auf wen es losgeht.</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">Wahnsinn lenken</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">Markiere eine Kreatur. Wer unter deiner Gezackten Krone des Wahnsinns steht, geht bis zu deinem nächsten Zug zuerst auf sie los.</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">Blutgespeiste Arkana</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">Blutgespeiste Arkana: +1 Würfelgröße</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">Blutgespeiste Arkana hat die Schadenswürfel dieses Zaubers um bis zu eine Größe erhöht.</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">Blutgespeiste Arkana: +2 Würfelgrößen</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">Blutgespeiste Arkana hat die Schadenswürfel dieses Zaubers um bis zu zwei Größen erhöht.</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">Blutgespeiste Arkana: +3 Würfelgrößen</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">Blutgespeiste Arkana hat die Schadenswürfel dieses Zaubers um bis zu drei Größen erhöht.</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">Blutgespeiste Arkana: +4 Würfelgrößen</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">Blutgespeiste Arkana hat die Schadenswürfel dieses Zaubers um bis zu vier Größen erhöht.</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">Blutgespeiste Arkana
+d4 zu d6: 2 TP pro Würfel</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">Jeder d4, den dieser Zauber für Schaden würfelt, wird zu einem d6. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">Blutgespeiste Arkana
+d4 zu d8: 5 TP pro Würfel</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">Jeder d4, den dieser Zauber für Schaden würfelt, wird zu einem d8. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">Blutgespeiste Arkana
+d4 zu d10: 9 TP pro Würfel</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">Jeder d4, den dieser Zauber für Schaden würfelt, wird zu einem d10. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">Blutgespeiste Arkana
+d4 zu d12: 14 TP pro Würfel</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">Jeder d4, den dieser Zauber für Schaden würfelt, wird zu einem d12. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">Blutgespeiste Arkana
+d6 zu d8: 2 TP pro Würfel</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">Jeder d6, den dieser Zauber für Schaden würfelt, wird zu einem d8. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">Blutgespeiste Arkana
+d6 zu d10: 5 TP pro Würfel</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">Jeder d6, den dieser Zauber für Schaden würfelt, wird zu einem d10. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">Blutgespeiste Arkana
+d6 zu d12: 9 TP pro Würfel</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">Jeder d6, den dieser Zauber für Schaden würfelt, wird zu einem d12. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">Blutgespeiste Arkana
+d8 zu d10: 2 TP pro Würfel</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">Jeder d8, den dieser Zauber für Schaden würfelt, wird zu einem d10. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">Blutgespeiste Arkana
+d8 zu d12: 5 TP pro Würfel</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">Jeder d8, den dieser Zauber für Schaden würfelt, wird zu einem d12. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">Blutgespeiste Arkana
+d10 zu d12: 2 TP pro Würfel</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">Jeder d10, den dieser Zauber für Schaden würfelt, wird zu einem d12. Zauber mit mehreren Würfelgrößen fragen für jede einmal. Ein Würfel kostet 2 TP für eine Größe mehr, 5 für zwei, 9 für drei und 14 für vier; bezahlt wird, sobald der Zauber trifft. Temporäre Trefferpunkte gehen zuerst drauf.</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">Feinde überall</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">Kann Freund und Feind nicht unterscheiden und behandelt jede Kreatur als Feind. Wiederholt den Intelligenzrettungswurf, wenn das Opfer Schaden erleidet.</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">Gezackte Krone des Wahnsinns</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">Greift an, auf wen der Zauberwirker zeigt. Jede getroffene Kreatur erleidet zusätzlich [1]. Macht am Ende jedes Zuges einen Weisheitsrettungswurf.</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">Vom Wahnsinn markiert</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">Wer unter einer Gezackten Krone des Wahnsinns steht, geht zuerst auf diese Kreatur los.</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">Psychischer Druck</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">Psychischer Druck eingesetzt</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">Psychischer Druck ist bis zu deinem nächsten Zug verbraucht.</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">Psychischer Druck</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">Ist beim Rettungswurf gegen diesen Zauber im Nachteil.</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">Geteilte Qual</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">Geteilte Qual</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">Teilt den Schmerz des Zersplitterten Geistes.</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">Vertieftes Reservoir</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">[1] durch Entfesseltes Delirium (das Dreifache deiner Magierstufe plus dein Intelligenzmodifikator).</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">Letzter Bruch verbraucht</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">Letzter Bruch kommt nach einer langen Rast zurück.</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">Letzter Bruch</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">Von einem zerspringenden Geist erfasst.</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">Zersplittertes Grauen</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">Verängstigt durch den Zusammenbruch eines Zersplitterten Geistes. Läuft so weit weg wie möglich.</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">Herrscher des Deliriums</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">Dein Wahnsinn schwappt nach außen. Du lernst Gezackte Krone des Wahnsinns, eine Version von Krone des Wahnsinns, die du nur im Delirium wirken kannst, für 4 psychischen Schaden. Sie wirkt bei jeder Kreatur mit Intelligenz 4 oder höher, hält an, solange du dich konzentrierst, und gibt jedem Treffer der gekrönten Kreatur zusätzlich [1].&lt;br&gt;&lt;br&gt;Du lernst auch Wahnsinn lenken, eine Bonusaktion, mit der du bestimmst, auf wen die gekrönte Kreatur losgeht.</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">Psychischer Peitschenhieb</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">Jede Kreatur, die diese hier trifft, erleidet zusätzlich [1].</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">Im Delirium kannst du einmal pro Zug, wenn du einen Verzauberungszauber wirkst oder einen Zauber, der psychischen Schaden verursacht und einen Rettungswurf verlangt, 4 psychischen Schaden erleiden, damit sein erstes Ziel beim Rettungswurf im Nachteil ist. Zersplitterter Fokus lässt deine Konzentration auf diesen Zauber in Ruhe.&lt;br&gt;&lt;br&gt;Du wirst beim Wirken gefragt. Im Reaktionsfenster kannst du es auf immer oder nie stellen.</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">Wenn du im Delirium Schaden erleidest, auch durch deine eigenen Fähigkeiten, kannst du deine Reaktion einsetzen, damit eine Kreatur im Umkreis von [1] ihn mit dir teilt. Es trifft die Kreatur, die dich verletzt hat, wenn sie in Reichweite ist, sonst den nächsten Feind. Sie macht einen Intelligenzrettungswurf und erleidet bei einem Misserfolg [2] oder die Hälfte deines Schadens, je nachdem, was höher ist.&lt;br&gt;&lt;br&gt;Du wirst wie bei jeder anderen Reaktion gefragt. Im Reaktionsfenster kannst du es auf immer oder nie stellen.</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">Apotheose des Zerschmetterten Geistes</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">Vertieftes Reservoir: Delirium gibt dir stattdessen [1] (das Dreifache deiner Magierstufe plus dein Intelligenzmodifikator).&lt;br&gt;&lt;br&gt;Zehrende Überladung: Eine 12 auf einem Würfel, den Blutgespeiste Arkana vergrößert hat, explodiert in einen weiteren d12, und für jede davon erhältst du Trefferpunkte in Höhe deines Intelligenzmodifikators zurück.</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">Wenn du im Delirium zu Boden gehst, zerspringt dein Geist nach außen. Du erhältst einen misslungenen Todesrettungswurf, und jeder Feind im Umkreis von [1] muss einen Weisheitsrettungswurf schaffen, sonst ist er verängstigt und läuft bis zum Ende seines nächsten Zuges vor dir weg.&lt;br&gt;&lt;br&gt;Einmal pro langer Rast. Es passiert von selbst: Wer am Boden liegt, kann keine Reaktion beantworten.</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">Du hast gerade Schaden erlitten. Teile ihn mit einer Kreatur im Umkreis von [1]: Sie macht einen Intelligenzrettungswurf und erleidet bei einem Misserfolg [2] oder die Hälfte deines Schadens, je nachdem, was höher ist.</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">Du hast gerade mit Blut für deine eigene Magie bezahlt. Teile das mit einer Kreatur im Umkreis von [1]: Sie macht einen Intelligenzrettungswurf und erleidet bei einem Misserfolg [2] oder die Hälfte des Blutes, das du bezahlt hast, je nachdem, was höher ist.</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">Erleide 4 psychischen Schaden, damit das erste Ziel dieses Zaubers beim Rettungswurf im Nachteil ist. Zersplitterter Fokus lässt deine Konzentration darauf in Ruhe.</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1 Würfel</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">%d Würfel</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">bis zu %d TP</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d TP</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s Schaden (vorher %d-%d)</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">%s, wenn alle treffen</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">Blutgespeiste Arkana&lt;br&gt;d%d zu d%d: %s, %s&lt;br&gt;%s</content>
+</contentList>

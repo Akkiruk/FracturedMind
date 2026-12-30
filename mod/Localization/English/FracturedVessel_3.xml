@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1 die</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">%d dice</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">up to %d HP</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d HP</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s dmg (was %d-%d)</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">%s if all hit</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">Blood-Fueled Arcana&lt;br&gt;d%d to d%d: %s, %s&lt;br&gt;%s</content>
+</contentList>

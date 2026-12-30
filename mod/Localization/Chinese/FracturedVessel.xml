@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h011f55ffg091dgf6fdg03ecg4178a0b71b49" version="1">破碎心智学派</content>
+  <content contentuid="h956d24abga802g8558g8671gf223a39333fc" version="1">你的心智裂开了，魔法从裂缝里涌出来。破碎心智用自己的鲜血和理智换取纯粹的力量，而且受伤的是谁，并不总由他们决定。</content>
+  <content contentuid="h716feee5g3b2bgbe83g5285gf04237969096" version="1">谵妄</content>
+  <content contentuid="h4dc2fe90gbc79gd900ge619gc4947bed80ea" version="1">失控谵妄的使用次数。长休后恢复。</content>
+  <content contentuid="h6a889bfagbb6bg4c15g93d8g821ab146c30e" version="1">失控谵妄</content>
+  <content contentuid="he9111f94ge28fg80e2gd90cg8251a2bfa5c1" version="1">放任疯狂涌入，持续1分钟。你获得[1]，血燃奥术开始生效，但对你发动的攻击具有优势，你的专注也会开始动摇。&lt;br&gt;&lt;br&gt;如果你失能，或者你的某个回合结束时既没有施放法术也没有受到伤害，就会提前结束。</content>
+  <content contentuid="h17292bb4g86f8g35c5gef2eg87b331d94dd4" version="1">失控谵妄（法术位）</content>
+  <content contentuid="h032b3383g502ag785ag2c78g461649167e55" version="1">谵妄次数用完了？消耗一个2环或更高的法术位，照样进入。</content>
+  <content contentuid="h2ce68683g36a2g6ef4g8dcfg962ba063406b" version="1">结束谵妄</content>
+  <content contentuid="hcbbcfdaegbe54g9a1eg599fg38b1f9311870" version="1">让自己振作起来，结束失控谵妄。</content>
+  <content contentuid="haa597b95gb4d4g9db6ga823gac3a2af3a3a3" version="1">失控谵妄</content>
+  <content contentuid="h126467ebgf2f7g755dg9574g70910381169a" version="1">对你发动的攻击具有优势。血燃奥术已生效。&lt;br&gt;&lt;br&gt;你的每个回合结束时，如果正在专注于疯狂法术以外的法术，就要进行一次体质豁免检定（难度等级为10加法术环阶），失败则失去专注。&lt;br&gt;&lt;br&gt;如果你的某个回合结束时既没有施放法术也没有受到伤害，谵妄就会结束。</content>
+  <content contentuid="hb3315b35g9baag65f5g1ba7g9eb2f1466820" version="1">动荡储备</content>
+  <content contentuid="hccb78442g8a6bgdc8cg5133gfc2abeae9f30" version="1">来自失控谵妄的[1]（法师等级的两倍加智力调整值）。谵妄结束时，剩下的会全部消失。</content>
+  <content contentuid="hccd39b35g081dg958eg2dd4g2ffef9a34948" version="1">血燃奥术</content>
+  <content contentuid="h23fd2a5fgb49cg8aafg16f1g745a071e3212" version="1">在失控谵妄中施放伤害法术时，你可以提升它的骰子大小：d4变d6，再变d8、d10、d12。该法术的所有伤害骰会一起提升。&lt;br&gt;&lt;br&gt;每提升一级，每枚骰子都要付出鲜血：第一级每枚骰子2点心灵伤害，第二级再加3点，第三级4点，第四级5点。8枚骰子的火球术提升一级需要16点。它会先扣除临时生命值，无视抗性，也不会打断你的专注。&lt;br&gt;&lt;br&gt;施法时，在反应提示中选择提升几级，或者跳过。每个选项都可以在反应面板里设为总是或从不。</content>
+  <content contentuid="h3d077634g04acg5f70ga18eg3b30020dee97" version="1">伤痕心灵</content>
+  <content contentuid="ha97814deg75b4g6e6dgf2b9g2bd9973053d5" version="1">你获得威吓熟练项和心灵伤害抗性。&lt;br&gt;&lt;br&gt;你的疯狂法术始终处于已准备状态：心灵之楔、不谐低语和疯狂冠冕，升级后还会更多。</content>
+  <content contentuid="hb09e8b13gc69dg1b44gc44fgf4013ba57a2c" version="1">破碎专注</content>
+  <content contentuid="h06303c30g7b4cg85f5gfd4bg5edf6a65a072" version="1">你破裂的心智很难维持不属于疯狂的法术。</content>
+  <content contentuid="he850bfedg6058g3f33ga9d0g45707d82b6a9" version="1">失控谵妄</content>
+  <content contentuid="hbefc343aga7b2g73d5gb239gb15f1c8969b2" version="1">使用附赠动作进入谵妄，持续1分钟。每次长休之间可以使用[1]次（等于你的熟练项加值），之后可以消耗一个2环或更高的法术位来使用。</content>
+  <content contentuid="h4e3e7e4fgd4e9gfd73gc953g96e03926c12a" version="1">谵妄已满足</content>
+  <content contentuid="h548ad773g1a46g5c77gbfa8g5fdd9cc6e17f" version="1">谵妄：消耗次数</content>
+  <content contentuid="hb985b4f5gc052g5ef7g82c5g4c50b3794342" version="1">谵妄：燃烧法术位</content>
+  <content contentuid="h0602900dgcfd6g55d7g88c2g9a88e9539377" version="1">你施放了法术或受到了伤害，所以谵妄会持续。如果你的某个回合结束时两者都没有，谵妄就会结束。</content>
+  <content contentuid="hb9d45b04g267bg5ba7g8dfegff9f0c4fe4ec" version="1">血之代价</content>
+  <content contentuid="h3e4b45c8ge479g533cgbf08g11a821904ddf" version="1">以生命值支付，用来助燃破碎心智的疯狂。</content>
+  <content contentuid="h31f4be5fg1b07g4954g833bg7d672355ff3d" version="1">心灵之楔</content>
+  <content contentuid="h964d0a05g4921g4734g918cgabe6ad8d43b2" version="1">把一根心灵力量的尖刺打入一个生物的心智。智力豁免检定失败时受到[1]，并且在你的下个回合结束前，豁免检定减去1d4。</content>
+  <content contentuid="hccefa034g6cdag4251g96f7g492554a83e87" version="1">这个生物接下来的豁免检定受到1d4减值。</content>
+  <content contentuid="h9d008537g574dg4adbga645gfc365305a84e" version="1">突触静电</content>
+  <content contentuid="hf7cc7254g3b92g447fgad13gdc748d7b4101" version="1">攻击掷骰和豁免检定减去1d6。每回合结束时进行一次智力豁免检定，成功即可摆脱。</content>
+  <content contentuid="hea55b150gf4f4g4701gb938g05b069757b73" version="1">突触静电</content>
+  <content contentuid="hf28c39d7g20d7g4004gbe55gf7347915cab9" version="1">心灵能量在[1]半径范围内爆发。智力豁免检定失败的生物受到[2]，并且思绪混乱，攻击掷骰和豁免检定受到1d6减值，最多持续10回合。成功则只受到一半伤害，没有其他效果。</content>
+  <content contentuid="h1f32f5bbg305ag4d54gb5afgc17904663892" version="1">律令痛苦</content>
+  <content contentuid="hbd711cfbgf1c3g4ebcg8f2fg9b3039fd9499" version="1">说出一个词，让一个生物被痛苦淹没。它受到[1]，如果生命值不超过100点，还会一直受剧痛折磨，直到在自己的回合结束时通过体质豁免检定。</content>
+  <content contentuid="h30200114ge3b2g4ebfgb0a2g5b83b3b803ce" version="1">几乎无法移动，攻击掷骰、属性检定以及除体质外的所有豁免检定具有劣势。每回合结束时通过体质豁免检定即可结束。</content>
+  <content contentuid="hd48c437bg7a37g47cfgb982g1ff6ea3ce952" version="1">弱智术</content>
+  <content contentuid="hab1042ebg7f3ag4265g9708g8d8e5ab63148" version="1">粉碎一个生物的心智。它受到[1]，如果智力豁免检定失败，智力和魅力会崩溃，并且无法施法。它在自己的每个回合结束时可以再次进行豁免检定。</content>
+  <content contentuid="h0062ea4agfe7ag4a32g92cdgeb7a52abfb1f" version="1">无法施法，智力和魅力尽毁。每回合结束时通过智力豁免检定即可结束。</content>
+  <content contentuid="h57620c00g9d7dg474bg985fg76a1863ff86f" version="1">怪影杀手</content>
+  <content contentuid="hb21bdd20gc385g417dg9b53g015049fe9781" version="1">让[1]半径范围内所有生物的心智充满最深的恐惧。感知豁免检定失败的生物受到[2]并陷入恐慌，成功则伤害减半。</content>
+  <content contentuid="hb40f058dg2661g56fdgafafgc29ddd51c4aa" version="1">四面皆敌</content>
+  <content contentuid="h88e1a9aag47f9g5b1aga5f6gd397e24ac354" version="1">侵入一个生物的心智，搅乱它的敌我之分。如果智力豁免检定失败，它会把周围的所有生物都当成敌人，包括它自己的盟友和你。&lt;br&gt;&lt;br&gt;每次受到伤害时，它可以再次进行豁免检定，成功则结束效果。</content>
+  <content contentuid="hf02205bbgefddg587fg996eg8c4cad8d7806" version="1">锯齿疯狂冠冕</content>
+  <content contentuid="h51b1dfe6g06abg5cbbgbca8gd10ca74d29c1" version="1">被你的谵妄改写的疯狂冠冕。除了法术位，还会让你受到4点心灵伤害。只能在谵妄中施放。&lt;br&gt;&lt;br&gt;对任何智力为4或更高的生物有效，只要你保持专注就会持续，戴冠目标击中的每个生物都会额外受到[1]。用指引疯狂来选择它攻击谁。</content>
+  <content contentuid="hb102f266g9b07g5e25gacffg195fb88e1f98" version="1">指引疯狂</content>
+  <content contentuid="h89520145g9632g5087ga1e5g2fd7b972a337" version="1">标记一个生物。直到你的下个回合，受你的锯齿疯狂冠冕影响的生物会优先攻击它。</content>
+  <content contentuid="hcf70512bgbe14g59cbgb330g6537a2eb2e3b" version="1">血燃奥术</content>
+  <content contentuid="h7006220bg8e24g5843gbac3g20e85f57b4be" version="1">血燃奥术：骰子提升1级</content>
+  <content contentuid="ha2abf109g0ca4g5ac7g8edag19ee14fefb09" version="1">血燃奥术把这个法术的伤害骰最多提升了一级。</content>
+  <content contentuid="hf5968950gc60cg544ag93e5g8602916c807d" version="1">血燃奥术：骰子提升2级</content>
+  <content contentuid="hca555c4bg0a3ag5dc9g8320g52f6d6435b1d" version="1">血燃奥术把这个法术的伤害骰最多提升了两级。</content>
+  <content contentuid="h1cf5af35g17cbg5cf7g9d4fgef18775cb3e0" version="1">血燃奥术：骰子提升3级</content>
+  <content contentuid="h90cdcc14gbbefg5c3fgbd07g0684a1e583eb" version="1">血燃奥术把这个法术的伤害骰最多提升了三级。</content>
+  <content contentuid="h25f9090ag0543g5e3dgb58eg110e94cf106a" version="1">血燃奥术：骰子提升4级</content>
+  <content contentuid="hd3c31526g09c3g5dc8g9b14gca6f20f34ea1" version="1">血燃奥术把这个法术的伤害骰最多提升了四级。</content>
+  <content contentuid="ha0040100g4ba9g531cg9c04gd42b6d126eb3" version="1">血燃奥术
+d4变d6：每枚骰子2点生命值</content>
+  <content contentuid="he14efca6g24a6g5bffgb644g3ef7eebcfbf9" version="1">这个法术掷出的每枚d4伤害骰都会变成d6。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha0040200g1e4dg5ab9g8160g11e3875d10e6" version="1">血燃奥术
+d4变d8：每枚骰子5点生命值</content>
+  <content contentuid="he8d4e5f5ge722g53adg9ed3g3d709310f737" version="1">这个法术掷出的每枚d4伤害骰都会变成d8。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha0040300g9f9eg586ega4cdg93b0cb7bce31" version="1">血燃奥术
+d4变d10：每枚骰子9点生命值</content>
+  <content contentuid="h452bfec5gb20eg53d3g8d64g67153d234423" version="1">这个法术掷出的每枚d4伤害骰都会变成d10。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha0040400ga6aag5684gbd88g56ac15a56e78" version="1">血燃奥术
+d4变d12：每枚骰子14点生命值</content>
+  <content contentuid="h00c194efg8ebag5cc4g8b62g1384a1a2b37d" version="1">这个法术掷出的每枚d4伤害骰都会变成d12。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha0060100g8cffg59e3gb7fdg0f39ece797bb" version="1">血燃奥术
+d6变d8：每枚骰子2点生命值</content>
+  <content contentuid="h860a569dgc531g52dagb80dg2e37ebed6fa7" version="1">这个法术掷出的每枚d6伤害骰都会变成d8。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha0060200g6493g54aegbc83g00c5631014a7" version="1">血燃奥术
+d6变d10：每枚骰子5点生命值</content>
+  <content contentuid="h1a9b487ag9fb7g578cga050g47eac7cdf5c8" version="1">这个法术掷出的每枚d6伤害骰都会变成d10。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha0060300g8e0eg5d24g840cgc9d086338c65" version="1">血燃奥术
+d6变d12：每枚骰子9点生命值</content>
+  <content contentuid="h40c63377g127ag5c47g8686g18f179c201b5" version="1">这个法术掷出的每枚d6伤害骰都会变成d12。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha0080100gae66g5274ga407gb9eeabcd779f" version="1">血燃奥术
+d8变d10：每枚骰子2点生命值</content>
+  <content contentuid="h5d7bbf19g4a33g5677gbfedg501995035334" version="1">这个法术掷出的每枚d8伤害骰都会变成d10。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha0080200g5cfag53f3ga300g648359965cbb" version="1">血燃奥术
+d8变d12：每枚骰子5点生命值</content>
+  <content contentuid="h59c6925ag0628g5cb1gb114gd72d21c9313b" version="1">这个法术掷出的每枚d8伤害骰都会变成d12。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="ha00a0100g8d2dg5285gb5dcgfca7511a66a0" version="1">血燃奥术
+d10变d12：每枚骰子2点生命值</content>
+  <content contentuid="hb8562f5cg294bg5b9cgb436ga5804a244801" version="1">这个法术掷出的每枚d10伤害骰都会变成d12。如果法术有不止一种骰子，会分别询问一次。每枚骰子提升一级需要2点生命值，两级5点，三级9点，四级14点，法术生效后支付。先扣除临时生命值。</content>
+  <content contentuid="h360e2a3cgc4a7g591agbd95gadac0dccea66" version="1">四面皆敌</content>
+  <content contentuid="h3da4c979ga3b2g5299g9d19g41a346786247" version="1">分不清敌我，把所有生物都当成敌人。每次受到伤害时，可以再次进行智力豁免检定。</content>
+  <content contentuid="h78b9eb49g23e2g50a9gaa2eg015f48bb2d18" version="1">锯齿疯狂冠冕</content>
+  <content contentuid="h34638e10ga70bg5dd6gb0d0g62511be6ab5c" version="1">施法者指向谁，就攻击谁。它击中的每个生物都会额外受到[1]。每回合结束时进行一次感知豁免检定。</content>
+  <content contentuid="hc159a317g1986g5106gb896g23e52fbae9af" version="1">疯狂标记</content>
+  <content contentuid="h6b7af5bfg4190g563dga494g0c4b87e38e42" version="1">受锯齿疯狂冠冕影响的生物会优先攻击这个生物。</content>
+  <content contentuid="h5b86607bg2658g5dfcga25eg4c38e972a271" version="1">心灵重压</content>
+  <content contentuid="h9309229cg0af7g5c23g8f39g66a7d4d6d4c0" version="1">心灵重压已使用</content>
+  <content contentuid="hf1f25332gab9fg5347g93eagdd0eaa1c4203" version="1">心灵重压已用过，直到你的下个回合。</content>
+  <content contentuid="hace155a4g4312g5db9g91d5g898b2e9ec02f" version="1">心灵重压</content>
+  <content contentuid="h3c46297dgf294g5a11gb996g48acbd45457b" version="1">对抗这个法术的豁免检定具有劣势。</content>
+  <content contentuid="h35414e6cg6d90g542dgbc5cg65c97b28bc7d" version="1">痛苦共鸣</content>
+  <content contentuid="hda4af923g3f55g5541g8ac1g1f6e97e751e5" version="1">痛苦共鸣</content>
+  <content contentuid="hd6045111gbcbag546dgbcc0gb14662be7633" version="1">分担破碎心智的痛苦。</content>
+  <content contentuid="h519feda9g119ag58f6g834fg38e58545c652" version="1">深层储备</content>
+  <content contentuid="hec628f30g60a8g509dg9c43g95cc9520c17d" version="1">来自失控谵妄的[1]（法师等级的三倍加智力调整值）。</content>
+  <content contentuid="h455ef69bgd13ag5f69ga4d3gb613178b1fc1" version="1">最终破碎已用尽</content>
+  <content contentuid="hdb14036dg0f58g5381gaa02g863633c001d0" version="1">最终破碎在长休后恢复。</content>
+  <content contentuid="hc1c41837g4c8dg5fd8g945dgff95f3ac5e7a" version="1">最终破碎</content>
+  <content contentuid="h1b3f480fgf69fg511egba46gc89aae0646ab" version="1">被卷入一个正在破碎的心智。</content>
+  <content contentuid="hfc1f5b16g45ddg5aa0g8a91gf5e44d45242a" version="1">崩碎恐惧</content>
+  <content contentuid="hbbf0fd55g0c67g5529gb9b6g395531b84569" version="1">被破碎心智的崩溃吓得陷入恐慌。会尽可能跑远。</content>
+  <content contentuid="hb3f1a516gb982g55dbg8016gffbeee5ec8b4" version="1">谵妄君主</content>
+  <content contentuid="h5a50c887g0e08g5bafg8df7g9638d1330c20" version="1">你的疯狂向外蔓延。你学会锯齿疯狂冠冕，这是疯狂冠冕的一个版本，只能在谵妄中施放，代价是4点心灵伤害。它对任何智力为4或更高的生物有效，只要你保持专注就会持续，并让戴冠生物的每次命中额外造成[1]。&lt;br&gt;&lt;br&gt;你还学会指引疯狂，用一个附赠动作选择戴冠生物攻击谁。</content>
+  <content contentuid="h43f3f2b5ga1a4g5eccga0e0gc7bc912c702b" version="1">心灵鞭笞</content>
+  <content contentuid="h3ea5f083gb01dg505bgb24dgb61282fc1a11" version="1">这个生物击中的每个生物都会额外受到[1]。</content>
+  <content contentuid="h796ef572g5a7dg5e6dgb278g063dce70741a" version="1">在谵妄中，每回合一次，当你施放惑控学派法术，或者施放造成心灵伤害且需要豁免检定的法术时，你可以受到4点心灵伤害，让它的第一个目标在豁免检定中具有劣势。破碎专注不会影响你对该法术的专注。&lt;br&gt;&lt;br&gt;施法时会询问你。可以在反应面板里设为总是或从不。</content>
+  <content contentuid="h833eb098g68d8g5dabg8c33g8665a7b1da73" version="1">在谵妄中，当你受到伤害时（包括来自你自己特性的伤害），你可以使用反应让[1]内的一个生物分担。如果伤害你的生物在范围内就选它，否则选最近的敌人。它进行一次智力豁免检定，失败则受到[2]或你所受伤害的一半，取较高者。&lt;br&gt;&lt;br&gt;它会像其他反应一样询问你。可以在反应面板里设为总是或从不。</content>
+  <content contentuid="hb9faada4g131cg553bg8adcg32c7dbe7f497" version="1">崩碎心智的升格</content>
+  <content contentuid="h1891a62dgd03cg5367g8a70g6944d14421a9" version="1">深层储备：谵妄改为给予你[1]（法师等级的三倍加智力调整值）。&lt;br&gt;&lt;br&gt;虹吸超载：经血燃奥术提升的骰子掷出12时会爆发，再掷一枚d12，每次爆发你都会恢复等同于智力调整值的生命值。</content>
+  <content contentuid="h021cea35g1a12g590dga64fg065d1cf23bfc" version="1">当你在谵妄中倒下时，你的心智会向外崩碎。你算作一次死亡豁免检定失败，[1]内的每个敌人进行一次感知豁免检定，失败则陷入恐慌并逃离你，直到其下个回合结束。&lt;br&gt;&lt;br&gt;每次长休一次。它会自动发生：倒下的角色无法使用反应。</content>
+  <content contentuid="h615e518fga3fag5b16g8887gc57e9e5786b2" version="1">你刚受到伤害。让[1]内的一个生物分担：它进行一次智力豁免检定，失败则受到[2]或你所受伤害的一半，取较高者。</content>
+  <content contentuid="h3643f245g64ccg54f1g8a36g9760cbcbceae" version="1">你刚为自己的魔法付出了鲜血。让[1]内的一个生物分担：它进行一次智力豁免检定，失败则受到[2]或你所付鲜血的一半，取较高者。</content>
+  <content contentuid="h6628dcc3g08deg5d17g9986gc2fb50e2402e" version="1">受到4点心灵伤害，让这个法术的第一个目标在豁免检定中具有劣势。破碎专注不会影响你对它的专注。</content>
+  <content contentuid="h9726844dgbe0eg5a78gbe0cg80012396b3fb" version="1">1枚骰子</content>
+  <content contentuid="h4fd24cc4g4606g50f1g8a34g3b8c20278531" version="1">%d枚骰子</content>
+  <content contentuid="hd0ded2e6g5227g5dbdg816cg700e8587190d" version="1">最多%d点生命值</content>
+  <content contentuid="h4e0bb433gb0e1g5520g9799g26037815075a" version="1">%d点生命值</content>
+  <content contentuid="hf444824dg80b7g5e45g9fa3g5ed254b465e6" version="1">%d-%d%s点伤害（原为%d-%d）</content>
+  <content contentuid="hd2435635ga306g58f1g9e4ag9dd2fad6f89d" version="1">全部命中时%s</content>
+  <content contentuid="h94492d6dg5f10g5fa8gbceag67628b806f69" version="1">血燃奥术&lt;br&gt;d%d变d%d：%s，%s&lt;br&gt;%s</content>
+</contentList>
